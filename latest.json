@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-16",
-  "timestamp": "2026-12-16T12:01:06.801201",
+  "date": "2026-12-17",
+  "timestamp": "2026-12-17T06:49:55.160773",
   "trending_models": [
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "deepseek-ai",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 22018,
-      "likes": 3061,
+      "downloads": 44508,
+      "likes": 3358,
       "num_parameters": 763205315794,
       "last_modified": "2026-12-14T15:00:11.000Z",
       "tags": [],
@@ -22,8 +22,8 @@
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Qwen",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 331870,
-      "likes": 10043,
+      "downloads": 355962,
+      "likes": 10223,
       "num_parameters": 56823261843,
       "last_modified": "2026-12-08T06:25:25.000Z",
       "tags": [],
@@ -35,25 +35,11 @@
       "size_category": "大型 (32B-128B)"
     },
     {
-      "id": "ideogram-ai/Ideogram-4.6-dev",
-      "author": "ideogram-ai",
-      "pipeline_tag": "image-to-image",
-      "downloads": 7989,
-      "likes": 1248,
-      "num_parameters": 9281661568,
-      "last_modified": "2026-12-09T18:25:56.000Z",
-      "tags": [],
-      "tech_keywords": [],
-      "source": "trending",
-      "tech_category": "图像生成",
-      "size_category": "中型 (7B-32B)"
-    },
-    {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "author": "AtomicChat",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 12116254,
-      "likes": 3926,
+      "downloads": 13017502,
+      "likes": 4078,
       "num_parameters": 26817024,
       "last_modified": "2026-12-14T18:06:28.000Z",
       "tags": [],
@@ -65,11 +51,25 @@
       "size_category": "微型 (<1B)"
     },
     {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "author": "ACE-Music",
+      "pipeline_tag": "text-to-audio",
+      "downloads": 7849,
+      "likes": 1008,
+      "num_parameters": null,
+      "last_modified": "2026-12-12T09:15:05.000Z",
+      "tags": [],
+      "tech_keywords": [],
+      "source": "trending",
+      "tech_category": "语音合成",
+      "size_category": "未知"
+    },
+    {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "author": "ISTA-DASLab",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 4766974,
-      "likes": 2310,
+      "downloads": 5044120,
+      "likes": 2387,
       "num_parameters": 20480458752,
       "last_modified": "2026-12-16T10:00:54.000Z",
       "tags": [],
@@ -84,8 +84,8 @@
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "author": "unsloth",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 31858394,
-      "likes": 4074,
+      "downloads": 33426285,
+      "likes": 4162,
       "num_parameters": 56376690560,
       "last_modified": "2026-12-09T11:43:14.000Z",
       "tags": [],
@@ -97,25 +97,25 @@
       "size_category": "大型 (32B-128B)"
     },
     {
-      "id": "ACE-Music/ACE-Music-V1-Flash",
-      "author": "ACE-Music",
-      "pipeline_tag": "text-to-audio",
-      "downloads": 6745,
-      "likes": 918,
-      "num_parameters": null,
-      "last_modified": "2026-12-12T09:15:05.000Z",
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "author": "ideogram-ai",
+      "pipeline_tag": "image-to-image",
+      "downloads": 8624,
+      "likes": 1319,
+      "num_parameters": 9281661568,
+      "last_modified": "2026-12-09T18:25:56.000Z",
       "tags": [],
       "tech_keywords": [],
       "source": "trending",
-      "tech_category": "语音合成",
-      "size_category": "未知"
+      "tech_category": "图像生成",
+      "size_category": "中型 (7B-32B)"
     },
     {
       "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
       "author": "ideogram-ai",
       "pipeline_tag": "image-to-image",
-      "downloads": 384341,
-      "likes": 1077,
+      "downloads": 409761,
+      "likes": 1160,
       "num_parameters": null,
       "last_modified": "2026-12-09T18:20:53.000Z",
       "tags": [],
@@ -125,25 +125,11 @@
       "size_category": "未知"
     },
     {
-      "id": "Nanbeige/Nanbeige4.3-3B",
-      "author": "Nanbeige",
-      "pipeline_tag": "text-generation",
-      "downloads": 14787,
-      "likes": 1617,
-      "num_parameters": 4169800704,
-      "last_modified": "2026-12-11T05:36:43.000Z",
-      "tags": [],
-      "tech_keywords": [],
-      "source": "trending",
-      "tech_category": "语言模型",
-      "size_category": "小型 (1B-7B)"
-    },
-    {
       "id": "ukisai/Swift-Qwen4-35B-A3B",
       "author": "ukisai",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 4050,
-      "likes": 596,
+      "downloads": 4901,
+      "likes": 635,
       "num_parameters": 56823261843,
       "last_modified": "2026-12-11T19:23:10.000Z",
       "tags": [],
@@ -153,6 +139,20 @@
       "source": "trending",
       "tech_category": "多模态模型",
       "size_category": "大型 (32B-128B)"
+    },
+    {
+      "id": "SteelmanLabs/Dexter-1-0.8B",
+      "author": "SteelmanLabs",
+      "pipeline_tag": "robotics",
+      "downloads": 2962,
+      "likes": 577,
+      "num_parameters": null,
+      "last_modified": "2026-12-11T17:20:31.000Z",
+      "tags": [],
+      "tech_keywords": [],
+      "source": "trending",
+      "tech_category": "其他",
+      "size_category": "未知"
     }
   ],
   "most_downloaded": [
@@ -161,7 +161,7 @@
       "author": "sentence-transformers",
       "pipeline_tag": "sentence-similarity",
       "downloads": 146640726,
-      "likes": 5933,
+      "likes": 5935,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -214,10 +214,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "BERT",
         "Transformer",
-        "Sentence",
-        "Embedding"
+        "BERT",
+        "Embedding",
+        "Sentence"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -309,10 +309,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "BERT",
         "Transformer",
-        "Sentence",
-        "Embedding"
+        "BERT",
+        "Embedding",
+        "Sentence"
       ],
       "source": "downloads",
       "tech_category": "其他",
@@ -351,10 +351,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
-        "BGE",
         "Embedding",
         "BERT",
+        "BGE",
+        "Sentence",
         "Transformer"
       ],
       "source": "downloads",
@@ -366,7 +366,7 @@
       "author": "Comfy-Org",
       "pipeline_tag": null,
       "downloads": 34481600,
-      "likes": 2847,
+      "likes": 2852,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -389,7 +389,7 @@
       "author": "BAAI",
       "pipeline_tag": "sentence-similarity",
       "downloads": 34481335,
-      "likes": 3697,
+      "likes": 3698,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -413,12 +413,12 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
-        "BGE",
         "Embedding",
         "BERT",
-        "Transformer",
-        "RoBERTa"
+        "RoBERTa",
+        "BGE",
+        "Sentence",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -428,8 +428,8 @@
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "author": "unsloth",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 31858394,
-      "likes": 4074,
+      "downloads": 33426285,
+      "likes": 4162,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -481,8 +481,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "BERT",
         "Transformer",
+        "BERT",
         "GPT"
       ],
       "source": "downloads",
@@ -494,7 +494,7 @@
       "author": "google-bert",
       "pipeline_tag": "fill-mask",
       "downloads": 28081602,
-      "likes": 2849,
+      "likes": 2850,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -532,7 +532,7 @@
       "author": "sentence-transformers",
       "pipeline_tag": "sentence-similarity",
       "downloads": 23376645,
-      "likes": 1407,
+      "likes": 1408,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -605,10 +605,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "BERT",
         "Transformer",
-        "Sentence",
-        "Embedding"
+        "BERT",
+        "Embedding",
+        "Sentence"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -619,7 +619,7 @@
       "author": "BAAI",
       "pipeline_tag": "feature-extraction",
       "downloads": 17713129,
-      "likes": 703,
+      "likes": 704,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -648,10 +648,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
-        "BGE",
         "Embedding",
         "BERT",
+        "BGE",
+        "Sentence",
         "Transformer"
       ],
       "source": "downloads",
@@ -713,8 +713,8 @@
       ],
       "tech_keywords": [
         "Transformer",
-        "Sentence",
-        "Embedding"
+        "Embedding",
+        "Sentence"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -725,7 +725,7 @@
       "author": "Qwen",
       "pipeline_tag": "text-generation",
       "downloads": 16706455,
-      "likes": 1096,
+      "likes": 1097,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -744,8 +744,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语言模型",
@@ -756,7 +756,7 @@
       "author": "jonatasgrosman",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 16385404,
-      "likes": 68,
+      "likes": 69,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -826,8 +826,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "T5"
+        "T5",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "其他",
@@ -838,7 +838,7 @@
       "author": "Comfy-Org",
       "pipeline_tag": null,
       "downloads": 15635836,
-      "likes": 1094,
+      "likes": 1095,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -862,7 +862,7 @@
       "author": "openai",
       "pipeline_tag": "zero-shot-image-classification",
       "downloads": 15613906,
-      "likes": 1061,
+      "likes": 1062,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -892,7 +892,7 @@
       "author": "Comfy-Org",
       "pipeline_tag": "image-to-video",
       "downloads": 15574529,
-      "likes": 1100,
+      "likes": 1103,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -934,8 +934,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
+        "DeepSeek",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语言模型",
@@ -946,7 +946,7 @@
       "author": "Alibaba-NLP",
       "pipeline_tag": "sentence-similarity",
       "downloads": 14255259,
-      "likes": 390,
+      "likes": 391,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1047,46 +1047,20 @@
         "region:us"
       ],
       "tech_keywords": [
-        "GTE",
         "Transformer",
-        "Sentence",
-        "Embedding"
+        "GTE",
+        "Embedding",
+        "Sentence"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
       "size_category": "未知"
     },
     {
-      "id": "hexgrad/Kokoro-82M",
-      "author": "hexgrad",
-      "pipeline_tag": "text-to-speech",
-      "downloads": 13908946,
-      "likes": 7523,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "text-to-speech",
-        "en",
-        "arxiv:2306.07691",
-        "arxiv:2203.02395",
-        "base_model:yl4579/StyleTTS2-LJSpeech",
-        "base_model:finetune:yl4579/StyleTTS2-LJSpeech",
-        "doi:10.57967/hf/4329",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "TTS"
-      ],
-      "source": "downloads",
-      "tech_category": "语音合成",
-      "size_category": "未知"
-    },
-    {
       "id": "ai-coustics/quail-voice-focus",
       "author": "ai-coustics",
       "pipeline_tag": "audio-to-audio",
-      "downloads": 13821740,
+      "downloads": 13977545,
       "likes": 35,
       "num_parameters": null,
       "last_modified": null,
@@ -1118,6 +1092,32 @@
       "size_category": "未知"
     },
     {
+      "id": "hexgrad/Kokoro-82M",
+      "author": "hexgrad",
+      "pipeline_tag": "text-to-speech",
+      "downloads": 13908946,
+      "likes": 7535,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "text-to-speech",
+        "en",
+        "arxiv:2306.07691",
+        "arxiv:2203.02395",
+        "base_model:yl4579/StyleTTS2-LJSpeech",
+        "base_model:finetune:yl4579/StyleTTS2-LJSpeech",
+        "doi:10.57967/hf/4329",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "TTS"
+      ],
+      "source": "downloads",
+      "tech_category": "语音合成",
+      "size_category": "未知"
+    },
+    {
       "id": "microsoft/Florence-2-base",
       "author": "microsoft",
       "pipeline_tag": "image-text-to-text",
@@ -1139,8 +1139,40 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Florence"
+        "Florence",
+        "Transformer"
+      ],
+      "source": "downloads",
+      "tech_category": "多模态模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 13017502,
+      "likes": 4078,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "gguf",
+        "safetensors",
+        "llama.cpp",
+        "qwen4",
+        "uncensored",
+        "abliteration",
+        "imatrix",
+        "atomic-chat",
+        "image-text-to-text",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:quantized:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "Llama",
+        "LLaMA",
+        "Qwen"
       ],
       "source": "downloads",
       "tech_category": "多模态模型",
@@ -1170,13 +1202,13 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
-        "BGE",
         "Embedding",
-        "Reranker",
         "BERT",
-        "Transformer",
-        "RoBERTa"
+        "RoBERTa",
+        "BGE",
+        "Sentence",
+        "Reranker",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "其他",
@@ -1187,7 +1219,7 @@
       "author": "Qwen",
       "pipeline_tag": "text-generation",
       "downloads": 12465947,
-      "likes": 579,
+      "likes": 580,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1208,43 +1240,11 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语言模型",
-      "size_category": "未知"
-    },
-    {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 12116254,
-      "likes": 3926,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "gguf",
-        "safetensors",
-        "llama.cpp",
-        "qwen4",
-        "uncensored",
-        "abliteration",
-        "imatrix",
-        "atomic-chat",
-        "image-text-to-text",
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:quantized:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "LLaMA",
-        "Llama",
-        "Qwen"
-      ],
-      "source": "downloads",
-      "tech_category": "多模态模型",
       "size_category": "未知"
     },
     {
@@ -1252,7 +1252,7 @@
       "author": "amazon",
       "pipeline_tag": "time-series-forecasting",
       "downloads": 11902653,
-      "likes": 519,
+      "likes": 520,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1284,7 +1284,7 @@
       "author": "Qwen",
       "pipeline_tag": "text-generation",
       "downloads": 11710287,
-      "likes": 1876,
+      "likes": 1875,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1304,8 +1304,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语言模型",
@@ -1316,7 +1316,7 @@
       "author": "audio-cpp",
       "pipeline_tag": "text-to-speech",
       "downloads": 11382308,
-      "likes": 372,
+      "likes": 374,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1346,7 +1346,7 @@
       "author": "intfloat",
       "pipeline_tag": "sentence-similarity",
       "downloads": 10721016,
-      "likes": 444,
+      "likes": 445,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1465,12 +1465,12 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
         "Embedding",
-        "BERT",
-        "Transformer",
         "E5",
-        "Yi"
+        "BERT",
+        "Yi",
+        "Sentence",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -1481,7 +1481,7 @@
       "author": "Comfy-Org",
       "pipeline_tag": "text-to-image",
       "downloads": 9796041,
-      "likes": 1389,
+      "likes": 1391,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1494,8 +1494,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Diffusion",
-        "Qwen"
+        "Qwen",
+        "Diffusion"
       ],
       "source": "downloads",
       "tech_category": "图像生成",
@@ -1506,7 +1506,7 @@
       "author": "Systran",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 9773725,
-      "likes": 93,
+      "likes": 96,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1616,8 +1616,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Yi",
-        "Whisper"
+        "Whisper",
+        "Yi"
       ],
       "source": "downloads",
       "tech_category": "语音识别",
@@ -1628,7 +1628,7 @@
       "author": "unsloth",
       "pipeline_tag": null,
       "downloads": 9454147,
-      "likes": 6233,
+      "likes": 6239,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1649,6 +1649,32 @@
       ],
       "source": "downloads",
       "tech_category": "其他",
+      "size_category": "未知"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "author": "unsloth",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 9278516,
+      "likes": 2314,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "gguf",
+        "conversational",
+        "image-text-to-text",
+        "moe",
+        "unsloth",
+        "base_model:thinkingmachines/Inkling-2-Mini",
+        "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "imatrix"
+      ],
+      "tech_keywords": [],
+      "source": "downloads",
+      "tech_category": "多模态模型",
       "size_category": "未知"
     },
     {
@@ -1678,9 +1704,9 @@
         "region:us"
       ],
       "tech_keywords": [
-        "BERT",
-        "Transformer",
         "Sentence",
+        "Transformer",
+        "BERT",
         "Embedding"
       ],
       "source": "downloads",
@@ -1688,37 +1714,11 @@
       "size_category": "未知"
     },
     {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "author": "unsloth",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 8827731,
-      "likes": 2309,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "gguf",
-        "conversational",
-        "image-text-to-text",
-        "moe",
-        "unsloth",
-        "base_model:thinkingmachines/Inkling-2-Mini",
-        "base_model:quantized:thinkingmachines/Inkling-2-Mini",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "imatrix"
-      ],
-      "tech_keywords": [],
-      "source": "downloads",
-      "tech_category": "多模态模型",
-      "size_category": "未知"
-    },
-    {
       "id": "FacebookAI/roberta-base",
       "author": "FacebookAI",
       "pipeline_tag": "fill-mask",
       "downloads": 8735168,
-      "likes": 621,
+      "likes": 622,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1744,8 +1744,8 @@
       ],
       "tech_keywords": [
         "BERT",
-        "Transformer",
-        "RoBERTa"
+        "RoBERTa",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "其他",
@@ -1756,7 +1756,7 @@
       "author": "sentence-transformers",
       "pipeline_tag": "sentence-similarity",
       "downloads": 8631301,
-      "likes": 495,
+      "likes": 496,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1828,11 +1828,11 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
         "Embedding",
         "BERT",
-        "Transformer",
-        "RoBERTa"
+        "RoBERTa",
+        "Sentence",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -1868,10 +1868,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "BERT",
         "Transformer",
-        "Sentence",
-        "Embedding"
+        "BERT",
+        "Embedding",
+        "Sentence"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -1882,7 +1882,7 @@
       "author": "unsloth",
       "pipeline_tag": "image-text-to-text",
       "downloads": 8484698,
-      "likes": 1889,
+      "likes": 1892,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1909,7 +1909,7 @@
       "author": "BAAI",
       "pipeline_tag": "feature-extraction",
       "downloads": 8445605,
-      "likes": 469,
+      "likes": 470,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1937,10 +1937,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
-        "BGE",
         "Embedding",
         "BERT",
+        "BGE",
+        "Sentence",
         "Transformer"
       ],
       "source": "downloads",
@@ -1952,7 +1952,7 @@
       "author": "ISTA-DASLab",
       "pipeline_tag": "image-text-to-text",
       "downloads": 8354329,
-      "likes": 1276,
+      "likes": 1277,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -1987,8 +1987,8 @@
       "id": "jesdga/Qwen3.8-Flash-Next-Basalt",
       "author": "jesdga",
       "pipeline_tag": null,
-      "downloads": 8287865,
-      "likes": 201,
+      "downloads": 8285995,
+      "likes": 203,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -2157,16 +2157,50 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
         "Embedding",
-        "BERT",
-        "Transformer",
         "E5",
+        "BERT",
         "RoBERTa",
-        "Yi"
+        "Yi",
+        "Sentence",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "OpenUncensored",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 7538632,
+      "likes": 681,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "gguf",
+        "uncensored",
+        "abliterated",
+        "qwen4",
+        "moe",
+        "llama.cpp",
+        "image-text-to-text",
+        "en",
+        "base_model:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "base_model:quantized:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "imatrix",
+        "conversational"
+      ],
+      "tech_keywords": [
+        "Llama",
+        "LLaMA",
+        "Qwen"
+      ],
+      "source": "downloads",
+      "tech_category": "多模态模型",
       "size_category": "未知"
     },
     {
@@ -2290,42 +2324,50 @@
       "tech_keywords": [
         "BERT",
         "Yi",
-        "Transformer",
-        "RoBERTa"
+        "RoBERTa",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "其他",
       "size_category": "未知"
     },
     {
-      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "OpenUncensored",
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "author": "SC117",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 7339557,
-      "likes": 674,
+      "downloads": 7272867,
+      "likes": 1429,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
         "gguf",
-        "uncensored",
+        "llama-cpp",
         "abliterated",
-        "qwen4",
+        "uncensored",
+        "quantization",
+        "tensor-transplant",
+        "unsloth",
+        "dynamic",
         "moe",
-        "llama.cpp",
+        "mixture-of-experts",
+        "qwen4",
+        "long-context",
+        "reasoning",
+        "red-teaming",
+        "lora",
         "image-text-to-text",
         "en",
-        "base_model:OpenUncensored/Qwen4-35B-A3B-Uncensored",
-        "base_model:quantized:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "zh",
+        "base_model:unsloth/Qwen4-35B-A3B-GGUF",
+        "base_model:quantized:unsloth/Qwen4-35B-A3B-GGUF",
         "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "imatrix",
-        "conversational"
+        "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
         "Llama",
-        "Qwen"
+        "LLaMA",
+        "Qwen",
+        "LoRA"
       ],
       "source": "downloads",
       "tech_category": "多模态模型",
@@ -2456,56 +2498,14 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
         "Embedding",
         "BERT",
-        "Transformer",
-        "RoBERTa"
+        "RoBERTa",
+        "Sentence",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
-      "size_category": "未知"
-    },
-    {
-      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "author": "SC117",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 6740275,
-      "likes": 1349,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "gguf",
-        "llama-cpp",
-        "abliterated",
-        "uncensored",
-        "quantization",
-        "tensor-transplant",
-        "unsloth",
-        "dynamic",
-        "moe",
-        "mixture-of-experts",
-        "qwen4",
-        "long-context",
-        "reasoning",
-        "red-teaming",
-        "lora",
-        "image-text-to-text",
-        "en",
-        "zh",
-        "base_model:unsloth/Qwen4-35B-A3B-GGUF",
-        "base_model:quantized:unsloth/Qwen4-35B-A3B-GGUF",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "LLaMA",
-        "LoRA",
-        "Llama",
-        "Qwen"
-      ],
-      "source": "downloads",
-      "tech_category": "多模态模型",
       "size_category": "未知"
     },
     {
@@ -2513,7 +2513,7 @@
       "author": "Comfy-Org",
       "pipeline_tag": null,
       "downloads": 6695268,
-      "likes": 1057,
+      "likes": 1058,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -2550,9 +2550,9 @@
         "region:us"
       ],
       "tech_keywords": [
+        "Sentence",
         "BERT",
-        "Transformer",
-        "Sentence"
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -2563,7 +2563,7 @@
       "author": "MiniMaxAI",
       "pipeline_tag": "image-text-to-video",
       "downloads": 6284996,
-      "likes": 7362,
+      "likes": 7416,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -2632,7 +2632,7 @@
       "author": "Comfy-Org",
       "pipeline_tag": "text-to-image",
       "downloads": 6220895,
-      "likes": 954,
+      "likes": 957,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -2678,8 +2678,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "ViT"
+        "ViT",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "图像理解",
@@ -2690,7 +2690,7 @@
       "author": "unsloth",
       "pipeline_tag": "image-text-to-text",
       "downloads": 6188503,
-      "likes": 1410,
+      "likes": 1413,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -2747,7 +2747,7 @@
       "author": "pyannote",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 5741669,
-      "likes": 6131,
+      "likes": 6163,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -2774,30 +2774,6 @@
       ],
       "source": "downloads",
       "tech_category": "语音识别",
-      "size_category": "未知"
-    },
-    {
-      "id": "Comfy-Org/MiniMax-H3-Image",
-      "author": "Comfy-Org",
-      "pipeline_tag": "text-to-image",
-      "downloads": 5723579,
-      "likes": 586,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "diffusion-single-file",
-        "comfyui",
-        "text-to-image",
-        "base_model:MiniMaxAI/MiniMax-H3-Image",
-        "base_model:finetune:MiniMaxAI/MiniMax-H3-Image",
-        "license:other",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Diffusion"
-      ],
-      "source": "downloads",
-      "tech_category": "图像生成",
       "size_category": "未知"
     },
     {
@@ -2842,11 +2818,35 @@
       ],
       "tech_keywords": [
         "BERT",
-        "Transformer",
-        "DeBERTa"
+        "DeBERTa",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "其他",
+      "size_category": "未知"
+    },
+    {
+      "id": "Comfy-Org/MiniMax-H3-Image",
+      "author": "Comfy-Org",
+      "pipeline_tag": "text-to-image",
+      "downloads": 5518188,
+      "likes": 589,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "diffusion-single-file",
+        "comfyui",
+        "text-to-image",
+        "base_model:MiniMaxAI/MiniMax-H3-Image",
+        "base_model:finetune:MiniMaxAI/MiniMax-H3-Image",
+        "license:other",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "Diffusion"
+      ],
+      "source": "downloads",
+      "tech_category": "图像生成",
       "size_category": "未知"
     },
     {
@@ -2854,7 +2854,7 @@
       "author": "openai",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 5485657,
-      "likes": 648,
+      "likes": 649,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -2975,9 +2975,9 @@
         "region:us"
       ],
       "tech_keywords": [
+        "Whisper",
         "Yi",
-        "Transformer",
-        "Whisper"
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语音识别",
@@ -2988,7 +2988,7 @@
       "author": "openai",
       "pipeline_tag": "text-generation",
       "downloads": 5451914,
-      "likes": 5339,
+      "likes": 5344,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3048,11 +3048,43 @@
       "size_category": "未知"
     },
     {
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 5387618,
+      "likes": 1381,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "gguf",
+        "llama.cpp",
+        "inkling2",
+        "uncensored",
+        "lora",
+        "image-text-to-text",
+        "base_model:thinkingmachines/Inkling-2-Mini",
+        "base_model:adapter:thinkingmachines/Inkling-2-Mini",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "imatrix",
+        "conversational"
+      ],
+      "tech_keywords": [
+        "Llama",
+        "LLaMA",
+        "LoRA"
+      ],
+      "source": "downloads",
+      "tech_category": "多模态模型",
+      "size_category": "未知"
+    },
+    {
       "id": "Qwen/Qwen3-8B",
       "author": "Qwen",
       "pipeline_tag": "text-generation",
       "downloads": 5360995,
-      "likes": 1574,
+      "likes": 1577,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3074,8 +3106,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语言模型",
@@ -3117,7 +3149,7 @@
       "author": "huihui-ai",
       "pipeline_tag": "image-text-to-text",
       "downloads": 5293060,
-      "likes": 2902,
+      "likes": 2916,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3146,10 +3178,10 @@
         "conversational"
       ],
       "tech_keywords": [
-        "LLaMA",
+        "Meta",
         "Qwen",
         "Llama",
-        "Meta",
+        "LLaMA",
         "Transformer"
       ],
       "source": "downloads",
@@ -3161,7 +3193,7 @@
       "author": "intfloat",
       "pipeline_tag": "sentence-similarity",
       "downloads": 5098417,
-      "likes": 406,
+      "likes": 407,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3281,13 +3313,13 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
         "Embedding",
-        "BERT",
-        "Transformer",
         "E5",
+        "BERT",
         "RoBERTa",
-        "Yi"
+        "Yi",
+        "Sentence",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -3298,7 +3330,7 @@
       "author": "ornith-ai",
       "pipeline_tag": "text-generation",
       "downloads": 5073892,
-      "likes": 3488,
+      "likes": 3491,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3318,43 +3350,11 @@
       "size_category": "未知"
     },
     {
-      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 5069782,
-      "likes": 1380,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "gguf",
-        "llama.cpp",
-        "inkling2",
-        "uncensored",
-        "lora",
-        "image-text-to-text",
-        "base_model:thinkingmachines/Inkling-2-Mini",
-        "base_model:adapter:thinkingmachines/Inkling-2-Mini",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "imatrix",
-        "conversational"
-      ],
-      "tech_keywords": [
-        "LLaMA",
-        "LoRA",
-        "Llama"
-      ],
-      "source": "downloads",
-      "tech_category": "多模态模型",
-      "size_category": "未知"
-    },
-    {
       "id": "google/gemma-4-31B-it",
       "author": "google",
       "pipeline_tag": "image-text-to-text",
       "downloads": 5065676,
-      "likes": 4497,
+      "likes": 4501,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3375,8 +3375,40 @@
       ],
       "tech_keywords": [
         "Gemma",
-        "Transformer",
-        "Google"
+        "Google",
+        "Transformer"
+      ],
+      "source": "downloads",
+      "tech_category": "多模态模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 5044120,
+      "likes": 2387,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "gguf",
+        "gsq",
+        "rco",
+        "quantization",
+        "mixed-precision",
+        "ist-daslab",
+        "moe",
+        "qwen4",
+        "image-text-to-text",
+        "arxiv:2604.18556",
+        "arxiv:2605.00649",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:quantized:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "Qwen"
       ],
       "source": "downloads",
       "tech_category": "多模态模型",
@@ -3415,7 +3447,7 @@
       "author": "pyannote",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 4954627,
-      "likes": 5931,
+      "likes": 5992,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3480,7 +3512,7 @@
       "author": "Qwen",
       "pipeline_tag": "feature-extraction",
       "downloads": 4842288,
-      "likes": 1326,
+      "likes": 1327,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3502,10 +3534,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
         "Sentence",
-        "Embedding",
-        "Qwen"
+        "Transformer",
+        "Qwen",
+        "Embedding"
       ],
       "source": "downloads",
       "tech_category": "嵌入模型",
@@ -3516,7 +3548,7 @@
       "author": "openai",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 4839155,
-      "likes": 309,
+      "likes": 310,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3636,9 +3668,9 @@
         "region:us"
       ],
       "tech_keywords": [
+        "Whisper",
         "Yi",
-        "Transformer",
-        "Whisper"
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语音识别",
@@ -3649,7 +3681,7 @@
       "author": "Qwen",
       "pipeline_tag": "text-generation",
       "downloads": 4829243,
-      "likes": 1616,
+      "likes": 1617,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3673,11 +3705,34 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语言模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "Comfy-Org/MOSS-Image",
+      "author": "Comfy-Org",
+      "pipeline_tag": null,
+      "downloads": 4827362,
+      "likes": 782,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "diffusion-single-file",
+        "comfyui",
+        "base_model:OpenMOSS-Team/MOSS-Image-Base",
+        "base_model:finetune:OpenMOSS-Team/MOSS-Image-Base",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "Diffusion"
+      ],
+      "source": "downloads",
+      "tech_category": "其他",
       "size_category": "未知"
     },
     {
@@ -3712,74 +3767,19 @@
         "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
         "Orca",
-        "Llama",
+        "SAM",
         "Microsoft",
         "InternLM",
         "01-ai",
-        "SAM",
-        "Transformer",
+        "Yi",
+        "Llama",
+        "LLaMA",
         "Phi",
-        "Yi"
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语言模型",
-      "size_category": "未知"
-    },
-    {
-      "id": "Comfy-Org/MOSS-Image",
-      "author": "Comfy-Org",
-      "pipeline_tag": null,
-      "downloads": 4790551,
-      "likes": 778,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "diffusion-single-file",
-        "comfyui",
-        "base_model:OpenMOSS-Team/MOSS-Image-Base",
-        "base_model:finetune:OpenMOSS-Team/MOSS-Image-Base",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Diffusion"
-      ],
-      "source": "downloads",
-      "tech_category": "其他",
-      "size_category": "未知"
-    },
-    {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 4766974,
-      "likes": 2310,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "gguf",
-        "gsq",
-        "rco",
-        "quantization",
-        "mixed-precision",
-        "ist-daslab",
-        "moe",
-        "qwen4",
-        "image-text-to-text",
-        "arxiv:2604.18556",
-        "arxiv:2605.00649",
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:quantized:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Qwen"
-      ],
-      "source": "downloads",
-      "tech_category": "多模态模型",
       "size_category": "未知"
     },
     {
@@ -3809,11 +3809,44 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Embedding",
-        "ResNet"
+        "ResNet",
+        "Embedding"
       ],
       "source": "downloads",
       "tech_category": "其他",
+      "size_category": "未知"
+    },
+    {
+      "id": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+      "author": "synthetic0x",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 4724956,
+      "likes": 347,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "gguf",
+        "quantized",
+        "imatrix",
+        "qwen4",
+        "qwen4_moe",
+        "abliterated",
+        "heretic",
+        "lora",
+        "image-text-to-text",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:quantized:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ],
+      "tech_keywords": [
+        "Qwen",
+        "LoRA"
+      ],
+      "source": "downloads",
+      "tech_category": "多模态模型",
       "size_category": "未知"
     },
     {
@@ -3821,7 +3854,7 @@
       "author": "stabilityai",
       "pipeline_tag": "text-to-image",
       "downloads": 4720435,
-      "likes": 8468,
+      "likes": 8471,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -3878,39 +3911,6 @@
       "size_category": "未知"
     },
     {
-      "id": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
-      "author": "synthetic0x",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 4454451,
-      "likes": 347,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "gguf",
-        "quantized",
-        "imatrix",
-        "qwen4",
-        "qwen4_moe",
-        "abliterated",
-        "heretic",
-        "lora",
-        "image-text-to-text",
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:quantized:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "tech_keywords": [
-        "LoRA",
-        "Qwen"
-      ],
-      "source": "downloads",
-      "tech_category": "多模态模型",
-      "size_category": "未知"
-    },
-    {
       "id": "Qwen/Qwen3.8-27B-FP8",
       "author": "Qwen",
       "pipeline_tag": "image-text-to-text",
@@ -3932,8 +3932,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "多模态模型",
@@ -3944,7 +3944,7 @@
       "author": "openai",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 4385520,
-      "likes": 3544,
+      "likes": 3546,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4063,10 +4063,10 @@
         "region:us"
       ],
       "tech_keywords": [
+        "Whisper",
         "OpenAI",
         "Yi",
-        "Transformer",
-        "Whisper"
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语音识别",
@@ -4077,7 +4077,7 @@
       "author": "Qwen",
       "pipeline_tag": null,
       "downloads": 4381025,
-      "likes": 645,
+      "likes": 648,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4101,7 +4101,7 @@
       "author": "coqui",
       "pipeline_tag": "text-to-speech",
       "downloads": 4360941,
-      "likes": 3921,
+      "likes": 3923,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4111,12 +4111,36 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Coqui",
         "TTS",
-        "XTTS"
+        "XTTS",
+        "Coqui"
       ],
       "source": "downloads",
       "tech_category": "语音合成",
+      "size_category": "未知"
+    },
+    {
+      "id": "jesdga/Qwen4-35B-A3B-Basalt",
+      "author": "jesdga",
+      "pipeline_tag": null,
+      "downloads": 4314707,
+      "likes": 934,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "basalt",
+        "qwen4",
+        "moe",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:quantized:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "Qwen"
+      ],
+      "source": "downloads",
+      "tech_category": "其他",
       "size_category": "未知"
     },
     {
@@ -4124,7 +4148,7 @@
       "author": "Qwen",
       "pipeline_tag": "image-text-to-text",
       "downloads": 4289804,
-      "likes": 2514,
+      "likes": 2521,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4143,8 +4167,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "多模态模型",
@@ -4193,7 +4217,7 @@
       "author": "ResembleAI",
       "pipeline_tag": "text-to-speech",
       "downloads": 4190435,
-      "likes": 1971,
+      "likes": 1975,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4261,35 +4285,11 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语言模型",
-      "size_category": "未知"
-    },
-    {
-      "id": "jesdga/Qwen4-35B-A3B-Basalt",
-      "author": "jesdga",
-      "pipeline_tag": null,
-      "downloads": 4162992,
-      "likes": 884,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "basalt",
-        "qwen4",
-        "moe",
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:quantized:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Qwen"
-      ],
-      "source": "downloads",
-      "tech_category": "其他",
       "size_category": "未知"
     },
     {
@@ -4297,7 +4297,7 @@
       "author": "zai-org",
       "pipeline_tag": "image-text-to-text",
       "downloads": 4090457,
-      "likes": 3326,
+      "likes": 3330,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4329,7 +4329,7 @@
       "author": "pyannote",
       "pipeline_tag": "voice-activity-detection",
       "downloads": 4083867,
-      "likes": 3127,
+      "likes": 3134,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4386,7 +4386,7 @@
       "author": "0bserverx",
       "pipeline_tag": "text-generation",
       "downloads": 4010243,
-      "likes": 1025,
+      "likes": 1033,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4409,8 +4409,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "downloads",
       "tech_category": "语言模型",
@@ -4450,7 +4450,7 @@
       "author": "handy-computer",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 3833384,
-      "likes": 16,
+      "likes": 17,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4546,7 +4546,7 @@
       "author": "Qwen",
       "pipeline_tag": "image-text-to-text",
       "downloads": 3226837,
-      "likes": 21559,
+      "likes": 21597,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4563,8 +4563,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
@@ -4575,7 +4575,7 @@
       "author": "black-forest-labs",
       "pipeline_tag": "text-to-image",
       "downloads": 293657,
-      "likes": 16276,
+      "likes": 16288,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4602,7 +4602,7 @@
       "author": "Lightricks",
       "pipeline_tag": "image-to-video",
       "downloads": 3327061,
-      "likes": 15862,
+      "likes": 16003,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4668,8 +4668,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
+        "DeepSeek",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -4680,7 +4680,7 @@
       "author": "moonshotai",
       "pipeline_tag": "image-text-to-text",
       "downloads": 358355,
-      "likes": 11944,
+      "likes": 11946,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4709,8 +4709,8 @@
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Qwen",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 331870,
-      "likes": 10043,
+      "downloads": 355962,
+      "likes": 10223,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4724,8 +4724,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
@@ -4736,7 +4736,7 @@
       "author": "facebook",
       "pipeline_tag": "mask-generation",
       "downloads": 1161994,
-      "likes": 8814,
+      "likes": 8891,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4766,7 +4766,7 @@
       "author": "stabilityai",
       "pipeline_tag": "text-to-image",
       "downloads": 4720435,
-      "likes": 8468,
+      "likes": 8471,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4799,7 +4799,7 @@
       "author": "meta-llama",
       "pipeline_tag": "text-generation",
       "downloads": 3478640,
-      "likes": 8417,
+      "likes": 8424,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4831,10 +4831,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
-        "Transformer",
         "Llama",
-        "Meta"
+        "LLaMA",
+        "Meta",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -4845,7 +4845,7 @@
       "author": "hexgrad",
       "pipeline_tag": "text-to-speech",
       "downloads": 13908946,
-      "likes": 7523,
+      "likes": 7535,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4867,38 +4867,11 @@
       "size_category": "未知"
     },
     {
-      "id": "Qwen/Qwen3.8-Flash-Next",
-      "author": "Qwen",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 353418,
-      "likes": 7461,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen4_exp",
-        "image-text-to-text",
-        "conversational",
-        "license:other",
-        "eval-results",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Transformer",
-        "Qwen"
-      ],
-      "source": "likes",
-      "tech_category": "多模态模型",
-      "size_category": "未知"
-    },
-    {
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
       "author": "meta-llama",
       "pipeline_tag": "text-generation",
       "downloads": 555827,
-      "likes": 7453,
+      "likes": 7516,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4921,13 +4894,40 @@
         "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
-        "Transformer",
         "Llama",
-        "Meta"
+        "LLaMA",
+        "Meta",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "Qwen/Qwen3.8-Flash-Next",
+      "author": "Qwen",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 353418,
+      "likes": 7494,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen4_exp",
+        "image-text-to-text",
+        "conversational",
+        "license:other",
+        "eval-results",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "Qwen",
+        "Transformer"
+      ],
+      "source": "likes",
+      "tech_category": "多模态模型",
       "size_category": "未知"
     },
     {
@@ -4935,7 +4935,7 @@
       "author": "MiniMaxAI",
       "pipeline_tag": "image-text-to-video",
       "downloads": 6284996,
-      "likes": 7362,
+      "likes": 7416,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -4974,7 +4974,7 @@
       "author": "black-forest-labs",
       "pipeline_tag": "text-to-image",
       "downloads": 284627,
-      "likes": 7128,
+      "likes": 7139,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5035,7 +5035,7 @@
       "author": "meta-llama",
       "pipeline_tag": "text-generation",
       "downloads": 108442,
-      "likes": 6761,
+      "likes": 6762,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5056,10 +5056,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
-        "Transformer",
         "Llama",
-        "Meta"
+        "LLaMA",
+        "Meta",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -5070,7 +5070,7 @@
       "author": "openai",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 3180592,
-      "likes": 6562,
+      "likes": 6567,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5190,9 +5190,9 @@
         "region:us"
       ],
       "tech_keywords": [
+        "Whisper",
         "Yi",
-        "Transformer",
-        "Whisper"
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语音识别",
@@ -5203,7 +5203,7 @@
       "author": "unsloth",
       "pipeline_tag": null,
       "downloads": 9454147,
-      "likes": 6233,
+      "likes": 6239,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5231,7 +5231,7 @@
       "author": "pyannote",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 5741669,
-      "likes": 6131,
+      "likes": 6163,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5264,8 +5264,8 @@
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "author": "deepseek-ai",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 489715,
-      "likes": 6012,
+      "downloads": 489046,
+      "likes": 6043,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5285,11 +5285,46 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
+        "DeepSeek",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "pyannote/speaker-diarization-community-1",
+      "author": "pyannote",
+      "pipeline_tag": "automatic-speech-recognition",
+      "downloads": 4954627,
+      "likes": 5992,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "pyannote-audio",
+        "pyannote",
+        "pyannote-audio-pipeline",
+        "audio",
+        "voice",
+        "speech",
+        "speaker",
+        "speaker-diarization",
+        "speaker-change-detection",
+        "voice-activity-detection",
+        "overlapped-speech-detection",
+        "automatic-speech-recognition",
+        "arxiv:2104.03603",
+        "arxiv:2111.14448",
+        "arxiv:2012.01477",
+        "arxiv:2110.07058",
+        "license:cc-by-4.0",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "ViT"
+      ],
+      "source": "likes",
+      "tech_category": "语音识别",
       "size_category": "未知"
     },
     {
@@ -5297,7 +5332,7 @@
       "author": "sentence-transformers",
       "pipeline_tag": "sentence-similarity",
       "downloads": 146640726,
-      "likes": 5933,
+      "likes": 5935,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5350,48 +5385,13 @@
         "region:us"
       ],
       "tech_keywords": [
-        "BERT",
         "Transformer",
-        "Sentence",
-        "Embedding"
+        "BERT",
+        "Embedding",
+        "Sentence"
       ],
       "source": "likes",
       "tech_category": "嵌入模型",
-      "size_category": "未知"
-    },
-    {
-      "id": "pyannote/speaker-diarization-community-1",
-      "author": "pyannote",
-      "pipeline_tag": "automatic-speech-recognition",
-      "downloads": 4954627,
-      "likes": 5931,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "pyannote-audio",
-        "pyannote",
-        "pyannote-audio-pipeline",
-        "audio",
-        "voice",
-        "speech",
-        "speaker",
-        "speaker-diarization",
-        "speaker-change-detection",
-        "voice-activity-detection",
-        "overlapped-speech-detection",
-        "automatic-speech-recognition",
-        "arxiv:2104.03603",
-        "arxiv:2111.14448",
-        "arxiv:2012.01477",
-        "arxiv:2110.07058",
-        "license:cc-by-4.0",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "ViT"
-      ],
-      "source": "likes",
-      "tech_category": "语音识别",
       "size_category": "未知"
     },
     {
@@ -5399,7 +5399,7 @@
       "author": "convaiinnovations",
       "pipeline_tag": "text-classification",
       "downloads": 20012,
-      "likes": 5917,
+      "likes": 5920,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5434,7 +5434,7 @@
       "author": "abenzerps",
       "pipeline_tag": "text-to-image",
       "downloads": 347388,
-      "likes": 5712,
+      "likes": 5713,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5482,8 +5482,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
+        "DeepSeek",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -5494,7 +5494,7 @@
       "author": "openai",
       "pipeline_tag": "text-generation",
       "downloads": 1781475,
-      "likes": 5515,
+      "likes": 5517,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5527,7 +5527,7 @@
       "author": "Tongyi-MAI",
       "pipeline_tag": "text-to-image",
       "downloads": 847699,
-      "likes": 5417,
+      "likes": 5421,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5553,7 +5553,7 @@
       "author": "openai",
       "pipeline_tag": "text-generation",
       "downloads": 5451914,
-      "likes": 5339,
+      "likes": 5344,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5579,6 +5579,37 @@
       ],
       "source": "likes",
       "tech_category": "语言模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "black-forest-labs/flux-3-image-klein-comfy",
+      "author": "black-forest-labs",
+      "pipeline_tag": "image-to-image",
+      "downloads": 956767,
+      "likes": 5149,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "diffusion-single-file",
+        "comfyui",
+        "image-generation",
+        "image-editing",
+        "flux",
+        "flux-3",
+        "black-forest-labs",
+        "image-to-image",
+        "en",
+        "base_model:black-forest-labs/flux-3-image-klein",
+        "base_model:finetune:black-forest-labs/flux-3-image-klein",
+        "license:other",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "FLUX",
+        "Diffusion"
+      ],
+      "source": "likes",
+      "tech_category": "图像生成",
       "size_category": "未知"
     },
     {
@@ -5612,42 +5643,11 @@
       "size_category": "未知"
     },
     {
-      "id": "black-forest-labs/flux-3-image-klein-comfy",
-      "author": "black-forest-labs",
-      "pipeline_tag": "image-to-image",
-      "downloads": 941050,
-      "likes": 5084,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "diffusion-single-file",
-        "comfyui",
-        "image-generation",
-        "image-editing",
-        "flux",
-        "flux-3",
-        "black-forest-labs",
-        "image-to-image",
-        "en",
-        "base_model:black-forest-labs/flux-3-image-klein",
-        "base_model:finetune:black-forest-labs/flux-3-image-klein",
-        "license:other",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "FLUX",
-        "Diffusion"
-      ],
-      "source": "likes",
-      "tech_category": "图像生成",
-      "size_category": "未知"
-    },
-    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
       "author": "deepseek-ai",
       "pipeline_tag": "image-text-to-text",
       "downloads": 438741,
-      "likes": 5058,
+      "likes": 5071,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5667,8 +5667,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
+        "DeepSeek",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
@@ -5749,8 +5749,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "BLOOM"
+        "BLOOM",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -5808,8 +5808,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Baidu"
+        "Baidu",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
@@ -5842,10 +5842,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
-        "Transformer",
         "Llama",
-        "Meta"
+        "LLaMA",
+        "Meta",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -5883,40 +5883,11 @@
       "size_category": "未知"
     },
     {
-      "id": "meta-llama/Llama-2-7b",
-      "author": "meta-llama",
-      "pipeline_tag": "text-generation",
-      "downloads": 88,
-      "likes": 4547,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "facebook",
-        "meta",
-        "pytorch",
-        "llama",
-        "llama-2",
-        "text-generation",
-        "en",
-        "arxiv:2307.09288",
-        "license:llama2",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "LLaMA",
-        "Llama",
-        "Meta"
-      ],
-      "source": "likes",
-      "tech_category": "语言模型",
-      "size_category": "未知"
-    },
-    {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "thinkingmachines",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 499565,
-      "likes": 4524,
+      "downloads": 516525,
+      "likes": 4566,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5944,11 +5915,40 @@
       "size_category": "未知"
     },
     {
+      "id": "meta-llama/Llama-2-7b",
+      "author": "meta-llama",
+      "pipeline_tag": "text-generation",
+      "downloads": 88,
+      "likes": 4547,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "facebook",
+        "meta",
+        "pytorch",
+        "llama",
+        "llama-2",
+        "text-generation",
+        "en",
+        "arxiv:2307.09288",
+        "license:llama2",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "Llama",
+        "LLaMA",
+        "Meta"
+      ],
+      "source": "likes",
+      "tech_category": "语言模型",
+      "size_category": "未知"
+    },
+    {
       "id": "google/gemma-4-31B-it",
       "author": "google",
       "pipeline_tag": "image-text-to-text",
       "downloads": 5065676,
-      "likes": 4497,
+      "likes": 4501,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -5969,8 +5969,8 @@
       ],
       "tech_keywords": [
         "Gemma",
-        "Transformer",
-        "Google"
+        "Google",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
@@ -5981,7 +5981,7 @@
       "author": "HauhauCS",
       "pipeline_tag": "image-text-to-text",
       "downloads": 1734927,
-      "likes": 4234,
+      "likes": 4237,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6011,11 +6011,39 @@
       "size_category": "未知"
     },
     {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "author": "unsloth",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 33426285,
+      "likes": 4162,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "gguf",
+        "unsloth",
+        "qwen",
+        "qwen4_moe",
+        "image-text-to-text",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:quantized:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ],
+      "tech_keywords": [
+        "Qwen"
+      ],
+      "source": "likes",
+      "tech_category": "多模态模型",
+      "size_category": "未知"
+    },
+    {
       "id": "mistralai/Mistral-7B-v0.1",
       "author": "mistralai",
       "pipeline_tag": "text-generation",
       "downloads": 201217,
-      "likes": 4154,
+      "likes": 4155,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6035,8 +6063,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Mistral"
+        "Mistral",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -6066,7 +6094,7 @@
       "author": "deepseek-ai",
       "pipeline_tag": "text-generation",
       "downloads": 1087926,
-      "likes": 4093,
+      "likes": 4094,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6084,35 +6112,39 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
+        "DeepSeek",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
       "size_category": "未知"
     },
     {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "author": "unsloth",
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
       "pipeline_tag": "image-text-to-text",
-      "downloads": 31858394,
-      "likes": 4074,
+      "downloads": 13017502,
+      "likes": 4078,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
         "gguf",
-        "unsloth",
-        "qwen",
-        "qwen4_moe",
+        "safetensors",
+        "llama.cpp",
+        "qwen4",
+        "uncensored",
+        "abliteration",
+        "imatrix",
+        "atomic-chat",
         "image-text-to-text",
         "base_model:Qwen/Qwen4-35B-A3B",
         "base_model:quantized:Qwen/Qwen4-35B-A3B",
         "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
+        "region:us"
       ],
       "tech_keywords": [
+        "Llama",
+        "LLaMA",
         "Qwen"
       ],
       "source": "likes",
@@ -6124,7 +6156,7 @@
       "author": "deepseek-ai",
       "pipeline_tag": "text-generation",
       "downloads": 887353,
-      "likes": 3991,
+      "likes": 3992,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6143,8 +6175,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
+        "DeepSeek",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -6155,7 +6187,7 @@
       "author": "stabilityai",
       "pipeline_tag": "text-to-image",
       "downloads": 42522,
-      "likes": 3947,
+      "likes": 3949,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6178,43 +6210,11 @@
       "size_category": "未知"
     },
     {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 12116254,
-      "likes": 3926,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "gguf",
-        "safetensors",
-        "llama.cpp",
-        "qwen4",
-        "uncensored",
-        "abliteration",
-        "imatrix",
-        "atomic-chat",
-        "image-text-to-text",
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:quantized:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "LLaMA",
-        "Llama",
-        "Qwen"
-      ],
-      "source": "likes",
-      "tech_category": "多模态模型",
-      "size_category": "未知"
-    },
-    {
       "id": "coqui/XTTS-v2",
       "author": "coqui",
       "pipeline_tag": "text-to-speech",
       "downloads": 4360941,
-      "likes": 3921,
+      "likes": 3923,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6224,9 +6224,9 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Coqui",
         "TTS",
-        "XTTS"
+        "XTTS",
+        "Coqui"
       ],
       "source": "likes",
       "tech_category": "语音合成",
@@ -6252,8 +6252,8 @@
       ],
       "tech_keywords": [
         "Stable",
-        "Diffusion",
-        "MPT"
+        "MPT",
+        "Diffusion"
       ],
       "source": "likes",
       "tech_category": "图像生成",
@@ -6288,8 +6288,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "BERT",
         "Transformer",
+        "BERT",
         "GPT"
       ],
       "source": "likes",
@@ -6297,58 +6297,11 @@
       "size_category": "未知"
     },
     {
-      "id": "lllyasviel/ControlNet",
-      "author": "lllyasviel",
-      "pipeline_tag": null,
-      "downloads": 1,
-      "likes": 3812,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "license:openrail",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "ControlNet"
-      ],
-      "source": "likes",
-      "tech_category": "其他",
-      "size_category": "未知"
-    },
-    {
-      "id": "Qwen/Qwen-Image-2.1",
-      "author": "Qwen",
-      "pipeline_tag": "text-to-image",
-      "downloads": 329510,
-      "likes": 3809,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "diffusers",
-        "safetensors",
-        "qwen",
-        "image-generation",
-        "image-editing",
-        "rgba",
-        "text-to-image",
-        "license:other",
-        "eval-results",
-        "diffusers:QwenImage21Pipeline",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Qwen"
-      ],
-      "source": "likes",
-      "tech_category": "图像生成",
-      "size_category": "未知"
-    },
-    {
       "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
       "author": "DavidAU",
       "pipeline_tag": "image-text-to-text",
       "downloads": 2580709,
-      "likes": 3807,
+      "likes": 3815,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6408,11 +6361,58 @@
         "conversational"
       ],
       "tech_keywords": [
-        "Yi",
-        "Qwen"
+        "Qwen",
+        "Yi"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "Qwen/Qwen-Image-2.1",
+      "author": "Qwen",
+      "pipeline_tag": "text-to-image",
+      "downloads": 329510,
+      "likes": 3815,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "qwen",
+        "image-generation",
+        "image-editing",
+        "rgba",
+        "text-to-image",
+        "license:other",
+        "eval-results",
+        "diffusers:QwenImage21Pipeline",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "Qwen"
+      ],
+      "source": "likes",
+      "tech_category": "图像生成",
+      "size_category": "未知"
+    },
+    {
+      "id": "lllyasviel/ControlNet",
+      "author": "lllyasviel",
+      "pipeline_tag": null,
+      "downloads": 1,
+      "likes": 3812,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "license:openrail",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "ControlNet"
+      ],
+      "source": "likes",
+      "tech_category": "其他",
       "size_category": "未知"
     },
     {
@@ -6420,7 +6420,7 @@
       "author": "BAAI",
       "pipeline_tag": "sentence-similarity",
       "downloads": 34481335,
-      "likes": 3697,
+      "likes": 3698,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6444,12 +6444,12 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Sentence",
-        "BGE",
         "Embedding",
         "BERT",
-        "Transformer",
-        "RoBERTa"
+        "RoBERTa",
+        "BGE",
+        "Sentence",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "嵌入模型",
@@ -6488,7 +6488,7 @@
       "author": "openai",
       "pipeline_tag": "automatic-speech-recognition",
       "downloads": 4385520,
-      "likes": 3544,
+      "likes": 3546,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6607,10 +6607,10 @@
         "region:us"
       ],
       "tech_keywords": [
+        "Whisper",
         "OpenAI",
         "Yi",
-        "Transformer",
-        "Whisper"
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语音识别",
@@ -6621,7 +6621,7 @@
       "author": "ornith-ai",
       "pipeline_tag": "text-generation",
       "downloads": 5073892,
-      "likes": 3488,
+      "likes": 3491,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6672,11 +6672,41 @@
       "size_category": "未知"
     },
     {
+      "id": "baidu/Unlimited-SVG",
+      "author": "baidu",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 47014,
+      "likes": 3459,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_vl_v2",
+        "feature-extraction",
+        "baidu",
+        "vision-language",
+        "image-text-to-text",
+        "custom_code",
+        "arxiv:2612.24780",
+        "license:mit",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "DeepSeek",
+        "Baidu",
+        "Transformer"
+      ],
+      "source": "likes",
+      "tech_category": "多模态模型",
+      "size_category": "未知"
+    },
+    {
       "id": "stabilityai/stable-video-diffusion-img2vid-xt",
       "author": "stabilityai",
       "pipeline_tag": "image-to-video",
       "downloads": 216282,
-      "likes": 3423,
+      "likes": 3424,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6749,41 +6779,11 @@
       "size_category": "未知"
     },
     {
-      "id": "baidu/Unlimited-SVG",
-      "author": "baidu",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 44080,
-      "likes": 3398,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "transformers",
-        "safetensors",
-        "deepseek_vl_v2",
-        "feature-extraction",
-        "baidu",
-        "vision-language",
-        "image-text-to-text",
-        "custom_code",
-        "arxiv:2612.24780",
-        "license:mit",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Transformer",
-        "Baidu",
-        "DeepSeek"
-      ],
-      "source": "likes",
-      "tech_category": "多模态模型",
-      "size_category": "未知"
-    },
-    {
       "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
       "author": "facebook",
       "pipeline_tag": "image-feature-extraction",
       "downloads": 611256,
-      "likes": 3367,
+      "likes": 3408,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6803,8 +6803,8 @@
       ],
       "tech_keywords": [
         "DINO",
-        "Transformer",
-        "ViT"
+        "ViT",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "其他",
@@ -6815,7 +6815,7 @@
       "author": "google",
       "pipeline_tag": "feature-extraction",
       "downloads": 241948,
-      "likes": 3361,
+      "likes": 3364,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6842,9 +6842,9 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Gemma",
-        "Transformer",
         "Sentence",
+        "Transformer",
+        "Gemma",
         "Embedding"
       ],
       "source": "likes",
@@ -6856,7 +6856,7 @@
       "author": "deepseek-ai",
       "pipeline_tag": "image-text-to-text",
       "downloads": 2121923,
-      "likes": 3359,
+      "likes": 3360,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6877,11 +6877,68 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
+        "DeepSeek",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "author": "deepseek-ai",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 44508,
+      "likes": 3358,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v41",
+        "text-generation",
+        "image-text-to-text",
+        "conversational",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "DeepSeek",
+        "Transformer"
+      ],
+      "source": "likes",
+      "tech_category": "多模态模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "facebook/sam-3d-body-dinov3",
+      "author": "facebook",
+      "pipeline_tag": null,
+      "downloads": 28466,
+      "likes": 3332,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "sam-3d-body",
+        "sam-3d",
+        "3d-human-mesh-recovery",
+        "human-pose-estimation",
+        "meta",
+        "en",
+        "license:other",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "DINO",
+        "SAM",
+        "Meta"
+      ],
+      "source": "likes",
+      "tech_category": "其他",
       "size_category": "未知"
     },
     {
@@ -6889,7 +6946,7 @@
       "author": "zai-org",
       "pipeline_tag": "image-text-to-text",
       "downloads": 4090457,
-      "likes": 3326,
+      "likes": 3330,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6920,8 +6977,8 @@
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
       "pipeline_tag": "text-generation",
-      "downloads": 58692,
-      "likes": 3284,
+      "downloads": 63730,
+      "likes": 3325,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6950,38 +7007,11 @@
       "size_category": "未知"
     },
     {
-      "id": "facebook/sam-3d-body-dinov3",
-      "author": "facebook",
-      "pipeline_tag": null,
-      "downloads": 28466,
-      "likes": 3271,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "sam-3d-body",
-        "sam-3d",
-        "3d-human-mesh-recovery",
-        "human-pose-estimation",
-        "meta",
-        "en",
-        "license:other",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Meta",
-        "DINO",
-        "SAM"
-      ],
-      "source": "likes",
-      "tech_category": "其他",
-      "size_category": "未知"
-    },
-    {
       "id": "Qwen/Qwen3.6-35B-A3B",
       "author": "Qwen",
       "pipeline_tag": "image-text-to-text",
       "downloads": 3303344,
-      "likes": 3248,
+      "likes": 3247,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -6998,8 +7028,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
@@ -7010,7 +7040,7 @@
       "author": "meta-llama",
       "pipeline_tag": "text-generation",
       "downloads": 577790,
-      "likes": 3220,
+      "likes": 3223,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7040,10 +7070,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
-        "Transformer",
         "Llama",
-        "Meta"
+        "LLaMA",
+        "Meta",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -7087,9 +7117,9 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
         "Qwen",
-        "NVIDIA"
+        "NVIDIA",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "多模态模型",
@@ -7121,8 +7151,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Mistral"
+        "Mistral",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -7133,7 +7163,7 @@
       "author": "meta-llama",
       "pipeline_tag": "text-generation",
       "downloads": 365208,
-      "likes": 3205,
+      "likes": 3206,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7164,10 +7194,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
-        "Transformer",
         "Llama",
-        "Meta"
+        "LLaMA",
+        "Meta",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -7225,8 +7255,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
+        "DeepSeek",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -7237,7 +7267,7 @@
       "author": "pyannote",
       "pipeline_tag": "voice-activity-detection",
       "downloads": 4083867,
-      "likes": 3127,
+      "likes": 3134,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7270,7 +7300,7 @@
       "author": "nvidia",
       "pipeline_tag": "audio-to-audio",
       "downloads": 321763,
-      "likes": 3076,
+      "likes": 3079,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7296,41 +7326,11 @@
       "size_category": "未知"
     },
     {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "author": "deepseek-ai",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 22018,
-      "likes": 3061,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "transformers",
-        "safetensors",
-        "deepseek_v41",
-        "text-generation",
-        "image-text-to-text",
-        "conversational",
-        "license:mit",
-        "eval-results",
-        "endpoints_compatible",
-        "8-bit",
-        "fp8",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Transformer",
-        "DeepSeek"
-      ],
-      "source": "likes",
-      "tech_category": "多模态模型",
-      "size_category": "未知"
-    },
-    {
       "id": "yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF",
       "author": "yuxinlu1",
       "pipeline_tag": "text-generation",
       "downloads": 124590,
-      "likes": 3027,
+      "likes": 3029,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7351,11 +7351,11 @@
         "conversational"
       ],
       "tech_keywords": [
-        "LLaMA",
-        "Google",
+        "E5",
         "Gemma",
         "Llama",
-        "E5"
+        "LLaMA",
+        "Google"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -7366,7 +7366,7 @@
       "author": "meta-llama",
       "pipeline_tag": "text-generation",
       "downloads": 378599,
-      "likes": 3012,
+      "likes": 3016,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7395,10 +7395,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
-        "Transformer",
         "Llama",
-        "Meta"
+        "LLaMA",
+        "Meta",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -7433,8 +7433,8 @@
         "conversational"
       ],
       "tech_keywords": [
-        "LLaMA",
         "Llama",
+        "LLaMA",
         "Qwen",
         "Meta"
       ],
@@ -7477,7 +7477,7 @@
       "author": "empero-ai",
       "pipeline_tag": "image-text-to-text",
       "downloads": 95998,
-      "likes": 2980,
+      "likes": 2981,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7505,8 +7505,8 @@
         "conversational"
       ],
       "tech_keywords": [
-        "LLaMA",
         "Llama",
+        "LLaMA",
         "Qwen"
       ],
       "source": "likes",
@@ -7541,8 +7541,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "GPT"
+        "GPT",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -7577,11 +7577,55 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Transformer",
-        "Qwen"
+        "Qwen",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
+      "size_category": "未知"
+    },
+    {
+      "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "author": "huihui-ai",
+      "pipeline_tag": "image-text-to-text",
+      "downloads": 5293060,
+      "likes": 2916,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "transformers",
+        "gguf",
+        "abliterated",
+        "uncensored",
+        "huihui",
+        "qwen3",
+        "unsloth",
+        "ternary",
+        "2-bit",
+        "llama-cpp",
+        "cuda",
+        "metal",
+        "on-device",
+        "hybrid-attention",
+        "prismml",
+        "bonsai",
+        "image-text-to-text",
+        "base_model:Qwen/Qwen3.8-27B",
+        "base_model:quantized:Qwen/Qwen3.8-27B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ],
+      "tech_keywords": [
+        "Meta",
+        "Qwen",
+        "Llama",
+        "LLaMA",
+        "Transformer"
+      ],
+      "source": "likes",
+      "tech_category": "多模态模型",
       "size_category": "未知"
     },
     {
@@ -7620,55 +7664,11 @@
       "size_category": "未知"
     },
     {
-      "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-      "author": "huihui-ai",
-      "pipeline_tag": "image-text-to-text",
-      "downloads": 5293060,
-      "likes": 2902,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "transformers",
-        "gguf",
-        "abliterated",
-        "uncensored",
-        "huihui",
-        "qwen3",
-        "unsloth",
-        "ternary",
-        "2-bit",
-        "llama-cpp",
-        "cuda",
-        "metal",
-        "on-device",
-        "hybrid-attention",
-        "prismml",
-        "bonsai",
-        "image-text-to-text",
-        "base_model:Qwen/Qwen3.8-27B",
-        "base_model:quantized:Qwen/Qwen3.8-27B",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "tech_keywords": [
-        "LLaMA",
-        "Qwen",
-        "Llama",
-        "Meta",
-        "Transformer"
-      ],
-      "source": "likes",
-      "tech_category": "多模态模型",
-      "size_category": "未知"
-    },
-    {
       "id": "mistralai/Mistral-7B-Instruct-v0.3",
       "author": "mistralai",
       "pipeline_tag": null,
       "downloads": 1481151,
-      "likes": 2886,
+      "likes": 2887,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7748,7 +7748,7 @@
       "author": "meta-llama",
       "pipeline_tag": "text-generation",
       "downloads": 514481,
-      "likes": 2865,
+      "likes": 2867,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7778,10 +7778,10 @@
         "region:us"
       ],
       "tech_keywords": [
-        "LLaMA",
-        "Transformer",
         "Llama",
-        "Meta"
+        "LLaMA",
+        "Meta",
+        "Transformer"
       ],
       "source": "likes",
       "tech_category": "语言模型",
@@ -7815,11 +7815,34 @@
       "size_category": "未知"
     },
     {
+      "id": "Comfy-Org/MiniMax-H3",
+      "author": "Comfy-Org",
+      "pipeline_tag": null,
+      "downloads": 34481600,
+      "likes": 2852,
+      "num_parameters": null,
+      "last_modified": null,
+      "tags": [
+        "diffusion-single-file",
+        "comfyui",
+        "base_model:MiniMaxAI/MiniMax-H3",
+        "base_model:finetune:MiniMaxAI/MiniMax-H3",
+        "license:other",
+        "region:us"
+      ],
+      "tech_keywords": [
+        "Diffusion"
+      ],
+      "source": "likes",
+      "tech_category": "其他",
+      "size_category": "未知"
+    },
+    {
       "id": "google-bert/bert-base-uncased",
       "author": "google-bert",
       "pipeline_tag": "fill-mask",
       "downloads": 28081602,
-      "likes": 2849,
+      "likes": 2850,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7853,34 +7876,11 @@
       "size_category": "未知"
     },
     {
-      "id": "Comfy-Org/MiniMax-H3",
-      "author": "Comfy-Org",
-      "pipeline_tag": null,
-      "downloads": 34481600,
-      "likes": 2847,
-      "num_parameters": null,
-      "last_modified": null,
-      "tags": [
-        "diffusion-single-file",
-        "comfyui",
-        "base_model:MiniMaxAI/MiniMax-H3",
-        "base_model:finetune:MiniMaxAI/MiniMax-H3",
-        "license:other",
-        "region:us"
-      ],
-      "tech_keywords": [
-        "Diffusion"
-      ],
-      "source": "likes",
-      "tech_category": "其他",
-      "size_category": "未知"
-    },
-    {
       "id": "Sentinel7/h3",
       "author": "Sentinel7",
       "pipeline_tag": null,
       "downloads": 0,
-      "likes": 2766,
+      "likes": 2841,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7897,7 +7897,7 @@
       "author": "circlestone-labs",
       "pipeline_tag": null,
       "downloads": 2533223,
-      "likes": 2752,
+      "likes": 2760,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7909,8 +7909,8 @@
         "region:us"
       ],
       "tech_keywords": [
-        "Diffusion",
-        "NVIDIA"
+        "NVIDIA",
+        "Diffusion"
       ],
       "source": "likes",
       "tech_category": "其他",
@@ -7921,7 +7921,7 @@
       "author": "HauhauCS",
       "pipeline_tag": null,
       "downloads": 800582,
-      "likes": 2722,
+      "likes": 2728,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7951,7 +7951,7 @@
       "author": "Qwen",
       "pipeline_tag": "text-to-image",
       "downloads": 390201,
-      "likes": 2701,
+      "likes": 2703,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -7978,7 +7978,7 @@
       "author": "black-forest-labs",
       "pipeline_tag": "image-to-image",
       "downloads": 310110,
-      "likes": 2682,
+      "likes": 2684,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -8007,7 +8007,7 @@
       "author": "Phr00t",
       "pipeline_tag": "text-to-image",
       "downloads": 0,
-      "likes": 2680,
+      "likes": 2681,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -8035,7 +8035,7 @@
       "author": "stabilityai",
       "pipeline_tag": "text-to-image",
       "downloads": 502197,
-      "likes": 2657,
+      "likes": 2658,
       "num_parameters": null,
       "last_modified": null,
       "tags": [
@@ -8088,8 +8088,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "BERT",
           "Transformer",
+          "BERT",
           "GPT"
         ],
         "source": "downloads",
@@ -8101,7 +8101,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-generation",
         "downloads": 16706455,
-        "likes": 1096,
+        "likes": 1097,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8120,8 +8120,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8150,8 +8150,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "DeepSeek"
+          "DeepSeek",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8162,7 +8162,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-generation",
         "downloads": 12465947,
-        "likes": 579,
+        "likes": 580,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8183,8 +8183,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8195,7 +8195,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-generation",
         "downloads": 11710287,
-        "likes": 1876,
+        "likes": 1875,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8215,8 +8215,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8227,7 +8227,7 @@
         "author": "openai",
         "pipeline_tag": "text-generation",
         "downloads": 5451914,
-        "likes": 5339,
+        "likes": 5344,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8291,7 +8291,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-generation",
         "downloads": 5360995,
-        "likes": 1574,
+        "likes": 1577,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8313,8 +8313,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8325,7 +8325,7 @@
         "author": "ornith-ai",
         "pipeline_tag": "text-generation",
         "downloads": 5073892,
-        "likes": 3488,
+        "likes": 3491,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8349,7 +8349,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-generation",
         "downloads": 4829243,
-        "likes": 1616,
+        "likes": 1617,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8373,8 +8373,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8412,16 +8412,16 @@
           "region:us"
         ],
         "tech_keywords": [
-          "LLaMA",
           "Orca",
-          "Llama",
+          "SAM",
           "Microsoft",
           "InternLM",
           "01-ai",
-          "SAM",
-          "Transformer",
+          "Yi",
+          "Llama",
+          "LLaMA",
           "Phi",
-          "Yi"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8452,8 +8452,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8488,7 +8488,7 @@
         "author": "0bserverx",
         "pipeline_tag": "text-generation",
         "downloads": 4010243,
-        "likes": 1025,
+        "likes": 1033,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8511,8 +8511,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8523,7 +8523,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-generation",
         "downloads": 3487062,
-        "likes": 787,
+        "likes": 789,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8544,8 +8544,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8556,7 +8556,7 @@
         "author": "meta-llama",
         "pipeline_tag": "text-generation",
         "downloads": 3478640,
-        "likes": 8417,
+        "likes": 8424,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8588,10 +8588,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "LLaMA",
-          "Transformer",
           "Llama",
-          "Meta"
+          "LLaMA",
+          "Meta",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8623,8 +8623,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8635,7 +8635,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-generation",
         "downloads": 3371250,
-        "likes": 774,
+        "likes": 777,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8656,8 +8656,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语言模型",
@@ -8667,7 +8667,7 @@
         "id": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
         "author": "turintech",
         "pipeline_tag": "text-generation",
-        "downloads": 2884437,
+        "downloads": 3115149,
         "likes": 16,
         "num_parameters": null,
         "last_modified": null,
@@ -8689,8 +8689,8 @@
           "conversational"
         ],
         "tech_keywords": [
-          "LLaMA",
           "Llama",
+          "LLaMA",
           "NVIDIA"
         ],
         "source": "downloads",
@@ -8701,7 +8701,7 @@
         "id": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
         "author": "peasantsmith",
         "pipeline_tag": "text-generation",
-        "downloads": 2439595,
+        "downloads": 2474802,
         "likes": 149,
         "num_parameters": null,
         "last_modified": null,
@@ -8731,8 +8731,8 @@
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "author": "unsloth",
         "pipeline_tag": "image-text-to-text",
-        "downloads": 31858394,
-        "likes": 4074,
+        "downloads": 33426285,
+        "likes": 4162,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8777,8 +8777,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Florence"
+          "Florence",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "多模态模型",
@@ -8788,8 +8788,8 @@
         "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "author": "AtomicChat",
         "pipeline_tag": "image-text-to-text",
-        "downloads": 12116254,
-        "likes": 3926,
+        "downloads": 13017502,
+        "likes": 4078,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8808,8 +8808,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "LLaMA",
           "Llama",
+          "LLaMA",
           "Qwen"
         ],
         "source": "downloads",
@@ -8820,8 +8820,8 @@
         "id": "unsloth/Inkling-2-Mini-GGUF",
         "author": "unsloth",
         "pipeline_tag": "image-text-to-text",
-        "downloads": 8827731,
-        "likes": 2309,
+        "downloads": 9278516,
+        "likes": 2314,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8847,7 +8847,7 @@
         "author": "unsloth",
         "pipeline_tag": "image-text-to-text",
         "downloads": 8484698,
-        "likes": 1889,
+        "likes": 1892,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8874,7 +8874,7 @@
         "author": "ISTA-DASLab",
         "pipeline_tag": "image-text-to-text",
         "downloads": 8354329,
-        "likes": 1276,
+        "likes": 1277,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8909,8 +8909,8 @@
         "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
         "author": "OpenUncensored",
         "pipeline_tag": "image-text-to-text",
-        "downloads": 7339557,
-        "likes": 674,
+        "downloads": 7538632,
+        "likes": 681,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8931,8 +8931,8 @@
           "conversational"
         ],
         "tech_keywords": [
-          "LLaMA",
           "Llama",
+          "LLaMA",
           "Qwen"
         ],
         "source": "downloads",
@@ -8943,8 +8943,8 @@
         "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
         "author": "SC117",
         "pipeline_tag": "image-text-to-text",
-        "downloads": 6740275,
-        "likes": 1349,
+        "downloads": 7272867,
+        "likes": 1429,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -8972,10 +8972,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "LLaMA",
-          "LoRA",
           "Llama",
-          "Qwen"
+          "LLaMA",
+          "Qwen",
+          "LoRA"
         ],
         "source": "downloads",
         "tech_category": "多模态模型",
@@ -8986,7 +8986,7 @@
         "author": "unsloth",
         "pipeline_tag": "image-text-to-text",
         "downloads": 6188503,
-        "likes": 1410,
+        "likes": 1413,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9013,11 +9013,43 @@
         "size_category": "未知"
       },
       {
+        "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "author": "AtomicChat",
+        "pipeline_tag": "image-text-to-text",
+        "downloads": 5387618,
+        "likes": 1381,
+        "num_parameters": null,
+        "last_modified": null,
+        "tags": [
+          "gguf",
+          "llama.cpp",
+          "inkling2",
+          "uncensored",
+          "lora",
+          "image-text-to-text",
+          "base_model:thinkingmachines/Inkling-2-Mini",
+          "base_model:adapter:thinkingmachines/Inkling-2-Mini",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "imatrix",
+          "conversational"
+        ],
+        "tech_keywords": [
+          "Llama",
+          "LLaMA",
+          "LoRA"
+        ],
+        "source": "downloads",
+        "tech_category": "多模态模型",
+        "size_category": "未知"
+      },
+      {
         "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
         "author": "huihui-ai",
         "pipeline_tag": "image-text-to-text",
         "downloads": 5293060,
-        "likes": 2902,
+        "likes": 2916,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9046,43 +9078,11 @@
           "conversational"
         ],
         "tech_keywords": [
-          "LLaMA",
+          "Meta",
           "Qwen",
           "Llama",
-          "Meta",
-          "Transformer"
-        ],
-        "source": "downloads",
-        "tech_category": "多模态模型",
-        "size_category": "未知"
-      },
-      {
-        "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-        "author": "AtomicChat",
-        "pipeline_tag": "image-text-to-text",
-        "downloads": 5069782,
-        "likes": 1380,
-        "num_parameters": null,
-        "last_modified": null,
-        "tags": [
-          "gguf",
-          "llama.cpp",
-          "inkling2",
-          "uncensored",
-          "lora",
-          "image-text-to-text",
-          "base_model:thinkingmachines/Inkling-2-Mini",
-          "base_model:adapter:thinkingmachines/Inkling-2-Mini",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "region:us",
-          "imatrix",
-          "conversational"
-        ],
-        "tech_keywords": [
           "LLaMA",
-          "LoRA",
-          "Llama"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "多模态模型",
@@ -9093,7 +9093,7 @@
         "author": "google",
         "pipeline_tag": "image-text-to-text",
         "downloads": 5065676,
-        "likes": 4497,
+        "likes": 4501,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9114,8 +9114,8 @@
         ],
         "tech_keywords": [
           "Gemma",
-          "Transformer",
-          "Google"
+          "Google",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "多模态模型",
@@ -9125,8 +9125,8 @@
         "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "author": "ISTA-DASLab",
         "pipeline_tag": "image-text-to-text",
-        "downloads": 4766974,
-        "likes": 2310,
+        "downloads": 5044120,
+        "likes": 2387,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9157,7 +9157,7 @@
         "id": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
         "author": "synthetic0x",
         "pipeline_tag": "image-text-to-text",
-        "downloads": 4454451,
+        "downloads": 4724956,
         "likes": 347,
         "num_parameters": null,
         "last_modified": null,
@@ -9179,8 +9179,8 @@
           "conversational"
         ],
         "tech_keywords": [
-          "LoRA",
-          "Qwen"
+          "Qwen",
+          "LoRA"
         ],
         "source": "downloads",
         "tech_category": "多模态模型",
@@ -9208,8 +9208,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "多模态模型",
@@ -9220,7 +9220,7 @@
         "author": "Qwen",
         "pipeline_tag": "image-text-to-text",
         "downloads": 4289804,
-        "likes": 2514,
+        "likes": 2521,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9239,8 +9239,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "多模态模型",
@@ -9251,7 +9251,7 @@
         "author": "zai-org",
         "pipeline_tag": "image-text-to-text",
         "downloads": 4090457,
-        "likes": 3326,
+        "likes": 3330,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9305,8 +9305,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Baidu"
+          "Baidu",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "多模态模型",
@@ -9316,8 +9316,8 @@
         "id": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
         "author": "SC117",
         "pipeline_tag": "image-text-to-text",
-        "downloads": 3512526,
-        "likes": 1112,
+        "downloads": 3502094,
+        "likes": 1113,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9350,8 +9350,8 @@
           "conversational"
         ],
         "tech_keywords": [
-          "LLaMA",
           "Llama",
+          "LLaMA",
           "Qwen"
         ],
         "source": "downloads",
@@ -9363,7 +9363,7 @@
         "author": "Qwen",
         "pipeline_tag": "image-text-to-text",
         "downloads": 3452885,
-        "likes": 1361,
+        "likes": 1364,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9382,8 +9382,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "Qwen"
+          "Qwen",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "多模态模型",
@@ -9396,7 +9396,7 @@
         "author": "Comfy-Org",
         "pipeline_tag": "text-to-image",
         "downloads": 9796041,
-        "likes": 1389,
+        "likes": 1391,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9409,8 +9409,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Diffusion",
-          "Qwen"
+          "Qwen",
+          "Diffusion"
         ],
         "source": "downloads",
         "tech_category": "图像生成",
@@ -9421,7 +9421,7 @@
         "author": "Comfy-Org",
         "pipeline_tag": "text-to-image",
         "downloads": 6220895,
-        "likes": 954,
+        "likes": 957,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9444,8 +9444,8 @@
         "id": "Comfy-Org/MiniMax-H3-Image",
         "author": "Comfy-Org",
         "pipeline_tag": "text-to-image",
-        "downloads": 5723579,
-        "likes": 586,
+        "downloads": 5518188,
+        "likes": 589,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9469,7 +9469,7 @@
         "author": "stabilityai",
         "pipeline_tag": "text-to-image",
         "downloads": 4720435,
-        "likes": 8468,
+        "likes": 8471,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9501,7 +9501,7 @@
         "id": "unsloth/Qwen-Image-2.1-Turbo-GGUF",
         "author": "unsloth",
         "pipeline_tag": "text-to-image",
-        "downloads": 2531603,
+        "downloads": 2530790,
         "likes": 138,
         "num_parameters": null,
         "last_modified": null,
@@ -9532,7 +9532,7 @@
         "author": "Comfy-Org",
         "pipeline_tag": "text-to-image",
         "downloads": 1844959,
-        "likes": 146,
+        "likes": 147,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9581,8 +9581,8 @@
         "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
         "author": "chatrlabs",
         "pipeline_tag": "text-to-image",
-        "downloads": 1469438,
-        "likes": 1826,
+        "downloads": 1567177,
+        "likes": 1882,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9617,7 +9617,7 @@
         "author": "unsloth",
         "pipeline_tag": "text-to-image",
         "downloads": 1404595,
-        "likes": 495,
+        "likes": 496,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9646,7 +9646,7 @@
         "author": "stable-diffusion-v1-5",
         "pipeline_tag": "text-to-image",
         "downloads": 1381900,
-        "likes": 1401,
+        "likes": 1402,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9678,7 +9678,7 @@
         "author": "Comfy-Org",
         "pipeline_tag": "text-to-image",
         "downloads": 1285739,
-        "likes": 717,
+        "likes": 718,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9703,7 +9703,7 @@
         "author": "SG161222",
         "pipeline_tag": "text-to-image",
         "downloads": 1237382,
-        "likes": 324,
+        "likes": 326,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9712,38 +9712,6 @@
           "license:openrail++",
           "endpoints_compatible",
           "diffusers:StableDiffusionXLPipeline",
-          "region:us"
-        ],
-        "tech_keywords": [
-          "Stable",
-          "Diffusion"
-        ],
-        "source": "downloads",
-        "tech_category": "图像生成",
-        "size_category": "未知"
-      },
-      {
-        "id": "Hearthscale/MiniMax-H3-Image-GGUF",
-        "author": "Hearthscale",
-        "pipeline_tag": "text-to-image",
-        "downloads": 1220194,
-        "likes": 30,
-        "num_parameters": null,
-        "last_modified": null,
-        "tags": [
-          "gguf",
-          "stable-diffusion.cpp",
-          "text-to-image",
-          "image-to-image",
-          "image-editing",
-          "minimax",
-          "minimax-h3",
-          "minimax-h3-image",
-          "quantized",
-          "en",
-          "base_model:MiniMaxAI/MiniMax-H3-Image",
-          "base_model:quantized:MiniMaxAI/MiniMax-H3-Image",
-          "license:other",
           "region:us"
         ],
         "tech_keywords": [
@@ -9785,11 +9753,43 @@
         "size_category": "未知"
       },
       {
+        "id": "Hearthscale/MiniMax-H3-Image-GGUF",
+        "author": "Hearthscale",
+        "pipeline_tag": "text-to-image",
+        "downloads": 1124669,
+        "likes": 30,
+        "num_parameters": null,
+        "last_modified": null,
+        "tags": [
+          "gguf",
+          "stable-diffusion.cpp",
+          "text-to-image",
+          "image-to-image",
+          "image-editing",
+          "minimax",
+          "minimax-h3",
+          "minimax-h3-image",
+          "quantized",
+          "en",
+          "base_model:MiniMaxAI/MiniMax-H3-Image",
+          "base_model:quantized:MiniMaxAI/MiniMax-H3-Image",
+          "license:other",
+          "region:us"
+        ],
+        "tech_keywords": [
+          "Stable",
+          "Diffusion"
+        ],
+        "source": "downloads",
+        "tech_category": "图像生成",
+        "size_category": "未知"
+      },
+      {
         "id": "MiniMaxAI/MiniMax-H3-Image",
         "author": "MiniMaxAI",
         "pipeline_tag": "text-to-image",
-        "downloads": 1057929,
-        "likes": 1661,
+        "downloads": 991697,
+        "likes": 1663,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9848,7 +9848,7 @@
         "author": "Tongyi-MAI",
         "pipeline_tag": "text-to-image",
         "downloads": 847699,
-        "likes": 5417,
+        "likes": 5421,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9874,7 +9874,7 @@
         "author": "cagliostrolab",
         "pipeline_tag": "text-to-image",
         "downloads": 784568,
-        "likes": 627,
+        "likes": 628,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9904,7 +9904,7 @@
         "author": "Comfy-Org",
         "pipeline_tag": "text-to-image",
         "downloads": 782788,
-        "likes": 273,
+        "likes": 275,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -9925,37 +9925,31 @@
         "size_category": "未知"
       },
       {
-        "id": "PrunaAI/P-Image-OSS-Comfy",
-        "author": "PrunaAI",
+        "id": "unsloth/MiniMax-H3-Image-GGUF",
+        "author": "unsloth",
         "pipeline_tag": "text-to-image",
-        "downloads": 772634,
-        "likes": 356,
+        "downloads": 767119,
+        "likes": 74,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
-          "diffusion-single-file",
-          "comfyui",
-          "text-to-image",
-          "image-to-image",
+          "gguf",
+          "unsloth",
+          "quantized",
+          "stable-diffusion.cpp",
+          "minimax-h3",
           "image-generation",
           "image-editing",
-          "prompt-upsampling",
-          "lora",
-          "int8",
-          "4-bit",
-          "minimax-h3",
-          "pruna-ai",
+          "text-to-image",
           "en",
-          "base_model:PrunaAI/P-Image-OSS",
-          "base_model:quantized:PrunaAI/P-Image-OSS",
+          "base_model:MiniMaxAI/MiniMax-H3-Image",
+          "base_model:quantized:MiniMaxAI/MiniMax-H3-Image",
           "license:other",
           "region:us"
         ],
         "tech_keywords": [
-          "LoRA",
-          "Diffusion",
-          "MPT",
-          "SAM"
+          "Stable",
+          "Diffusion"
         ],
         "source": "downloads",
         "tech_category": "图像生成",
@@ -10047,7 +10041,7 @@
         "author": "unsloth",
         "pipeline_tag": "text-to-video",
         "downloads": 450569,
-        "likes": 37,
+        "likes": 38,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -10121,7 +10115,7 @@
         "author": "QuantStack",
         "pipeline_tag": "text-to-video",
         "downloads": 318088,
-        "likes": 331,
+        "likes": 332,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -10143,7 +10137,7 @@
         "author": "drbaph",
         "pipeline_tag": "text-to-video",
         "downloads": 289004,
-        "likes": 542,
+        "likes": 543,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -10207,7 +10201,7 @@
         "author": "ChrisColeTech",
         "pipeline_tag": "text-to-video",
         "downloads": 206838,
-        "likes": 342,
+        "likes": 350,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -10280,7 +10274,7 @@
         "id": "Comfy-Org/PAN2",
         "author": "Comfy-Org",
         "pipeline_tag": "text-to-video",
-        "downloads": 179428,
+        "downloads": 190591,
         "likes": 60,
         "num_parameters": null,
         "last_modified": null,
@@ -10304,7 +10298,7 @@
         "id": "Abiray/Sulphur-3-GGUF",
         "author": "Abiray",
         "pipeline_tag": "text-to-video",
-        "downloads": 178298,
+        "downloads": 180748,
         "likes": 33,
         "num_parameters": null,
         "last_modified": null,
@@ -10332,7 +10326,7 @@
         "author": "larryvrh",
         "pipeline_tag": "text-to-video",
         "downloads": 161094,
-        "likes": 1277,
+        "likes": 1278,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -10378,34 +10372,10 @@
         "size_category": "未知"
       },
       {
-        "id": "Wan-AI/Wan2.1-T2V-14B-Diffusers",
-        "author": "Wan-AI",
-        "pipeline_tag": "text-to-video",
-        "downloads": 123036,
-        "likes": 54,
-        "num_parameters": null,
-        "last_modified": null,
-        "tags": [
-          "diffusers",
-          "safetensors",
-          "video generation",
-          "text-to-video",
-          "en",
-          "zh",
-          "license:apache-2.0",
-          "diffusers:WanPipeline",
-          "region:us"
-        ],
-        "tech_keywords": [],
-        "source": "downloads",
-        "tech_category": "视频生成",
-        "size_category": "未知"
-      },
-      {
         "id": "H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
         "author": "H3-Tiny",
         "pipeline_tag": "text-to-video",
-        "downloads": 122796,
+        "downloads": 123735,
         "likes": 45,
         "num_parameters": null,
         "last_modified": null,
@@ -10426,6 +10396,30 @@
         "tech_keywords": [
           "Diffusion"
         ],
+        "source": "downloads",
+        "tech_category": "视频生成",
+        "size_category": "未知"
+      },
+      {
+        "id": "Wan-AI/Wan2.1-T2V-14B-Diffusers",
+        "author": "Wan-AI",
+        "pipeline_tag": "text-to-video",
+        "downloads": 123036,
+        "likes": 54,
+        "num_parameters": null,
+        "last_modified": null,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "video generation",
+          "text-to-video",
+          "en",
+          "zh",
+          "license:apache-2.0",
+          "diffusers:WanPipeline",
+          "region:us"
+        ],
+        "tech_keywords": [],
         "source": "downloads",
         "tech_category": "视频生成",
         "size_category": "未知"
@@ -10485,7 +10479,7 @@
         "author": "hexgrad",
         "pipeline_tag": "text-to-speech",
         "downloads": 13908946,
-        "likes": 7523,
+        "likes": 7535,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -10511,7 +10505,7 @@
         "author": "audio-cpp",
         "pipeline_tag": "text-to-speech",
         "downloads": 11382308,
-        "likes": 372,
+        "likes": 374,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -10541,7 +10535,7 @@
         "author": "coqui",
         "pipeline_tag": "text-to-speech",
         "downloads": 4360941,
-        "likes": 3921,
+        "likes": 3923,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -10551,9 +10545,9 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Coqui",
           "TTS",
-          "XTTS"
+          "XTTS",
+          "Coqui"
         ],
         "source": "downloads",
         "tech_category": "语音合成",
@@ -10564,7 +10558,7 @@
         "author": "ResembleAI",
         "pipeline_tag": "text-to-speech",
         "downloads": 4190435,
-        "likes": 1971,
+        "likes": 1975,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -10612,7 +10606,7 @@
         "author": "k2-fsa",
         "pipeline_tag": "text-to-speech",
         "downloads": 3574085,
-        "likes": 1815,
+        "likes": 1820,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11275,9 +11269,9 @@
           "region:us"
         ],
         "tech_keywords": [
+          "Qwen",
           "LCM",
-          "Yi",
-          "Qwen"
+          "Yi"
         ],
         "source": "downloads",
         "tech_category": "语音合成",
@@ -11320,7 +11314,7 @@
         "author": "Serveurperso",
         "pipeline_tag": "text-to-speech",
         "downloads": 1826099,
-        "likes": 80,
+        "likes": 81,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11386,8 +11380,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Phi",
-          "TTS"
+          "TTS",
+          "Phi"
         ],
         "source": "downloads",
         "tech_category": "语音合成",
@@ -11398,7 +11392,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-to-speech",
         "downloads": 1321377,
-        "likes": 2325,
+        "likes": 2330,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11423,7 +11417,7 @@
         "author": "openbmb",
         "pipeline_tag": "text-to-speech",
         "downloads": 1308338,
-        "likes": 1371,
+        "likes": 1375,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11472,8 +11466,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Diffusion",
-          "TTS"
+          "TTS",
+          "Diffusion"
         ],
         "source": "downloads",
         "tech_category": "语音合成",
@@ -11484,7 +11478,7 @@
         "author": "onnx-community",
         "pipeline_tag": "text-to-speech",
         "downloads": 1092951,
-        "likes": 307,
+        "likes": 308,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11510,7 +11504,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-to-speech",
         "downloads": 1043995,
-        "likes": 382,
+        "likes": 385,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11559,8 +11553,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Phi",
-          "TTS"
+          "TTS",
+          "Phi"
         ],
         "source": "downloads",
         "tech_category": "语音合成",
@@ -11571,7 +11565,7 @@
         "author": "Serveurperso",
         "pipeline_tag": "text-to-speech",
         "downloads": 963127,
-        "likes": 96,
+        "likes": 98,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11744,7 +11738,7 @@
         "author": "Qwen",
         "pipeline_tag": "text-to-speech",
         "downloads": 822403,
-        "likes": 510,
+        "likes": 511,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11772,7 +11766,7 @@
         "id": "Jmica/Drama-3-GGUF",
         "author": "Jmica",
         "pipeline_tag": "text-to-speech",
-        "downloads": 669710,
+        "downloads": 702202,
         "likes": 56,
         "num_parameters": null,
         "last_modified": null,
@@ -11799,7 +11793,7 @@
         "author": "ampixa",
         "pipeline_tag": "text-to-speech",
         "downloads": 561263,
-        "likes": 97,
+        "likes": 98,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11861,8 +11855,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "ViT",
           "TTS",
+          "ViT",
           "VITS",
           "MMS",
           "Transformer"
@@ -11875,7 +11869,7 @@
         "id": "tokenaii/Replica-Harf-EG",
         "author": "tokenaii",
         "pipeline_tag": "text-to-speech",
-        "downloads": 480882,
+        "downloads": 480908,
         "likes": 2,
         "num_parameters": null,
         "last_modified": null,
@@ -11911,9 +11905,9 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Diffusion",
           "TTS",
-          "Qwen"
+          "Qwen",
+          "Diffusion"
         ],
         "source": "downloads",
         "tech_category": "语音合成",
@@ -11951,7 +11945,7 @@
         "author": "jonatasgrosman",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 16385404,
-        "likes": 68,
+        "likes": 69,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -11985,7 +11979,7 @@
         "author": "Systran",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 9773725,
-        "likes": 93,
+        "likes": 96,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -12095,8 +12089,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Yi",
-          "Whisper"
+          "Whisper",
+          "Yi"
         ],
         "source": "downloads",
         "tech_category": "语音识别",
@@ -12107,7 +12101,7 @@
         "author": "pyannote",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 5741669,
-        "likes": 6131,
+        "likes": 6163,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -12141,7 +12135,7 @@
         "author": "openai",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 5485657,
-        "likes": 648,
+        "likes": 649,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -12262,9 +12256,9 @@
           "region:us"
         ],
         "tech_keywords": [
+          "Whisper",
           "Yi",
-          "Transformer",
-          "Whisper"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语音识别",
@@ -12275,7 +12269,7 @@
         "author": "pyannote",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 4954627,
-        "likes": 5931,
+        "likes": 5992,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -12310,7 +12304,7 @@
         "author": "openai",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 4839155,
-        "likes": 309,
+        "likes": 310,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -12430,9 +12424,9 @@
           "region:us"
         ],
         "tech_keywords": [
+          "Whisper",
           "Yi",
-          "Transformer",
-          "Whisper"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语音识别",
@@ -12443,7 +12437,7 @@
         "author": "openai",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 4385520,
-        "likes": 3544,
+        "likes": 3546,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -12562,10 +12556,10 @@
           "region:us"
         ],
         "tech_keywords": [
+          "Whisper",
           "OpenAI",
           "Yi",
-          "Transformer",
-          "Whisper"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语音识别",
@@ -12614,7 +12608,7 @@
         "author": "handy-computer",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 3833384,
-        "likes": 16,
+        "likes": 17,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -12674,8 +12668,8 @@
         "id": "handy-computer/parakeet-ultra-gguf",
         "author": "handy-computer",
         "pipeline_tag": "automatic-speech-recognition",
-        "downloads": 3565744,
-        "likes": 23,
+        "downloads": 3529401,
+        "likes": 24,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -12839,8 +12833,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Yi",
-          "Whisper"
+          "Whisper",
+          "Yi"
         ],
         "source": "downloads",
         "tech_category": "语音识别",
@@ -12943,7 +12937,7 @@
         "author": "openai",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 3180592,
-        "likes": 6562,
+        "likes": 6567,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -13063,9 +13057,9 @@
           "region:us"
         ],
         "tech_keywords": [
+          "Whisper",
           "Yi",
-          "Transformer",
-          "Whisper"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语音识别",
@@ -13076,7 +13070,7 @@
         "author": "Systran",
         "pipeline_tag": "automatic-speech-recognition",
         "downloads": 2808178,
-        "likes": 82,
+        "likes": 83,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -13186,8 +13180,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Yi",
-          "Whisper"
+          "Whisper",
+          "Yi"
         ],
         "source": "downloads",
         "tech_category": "语音识别",
@@ -13394,8 +13388,8 @@
         ],
         "tech_keywords": [
           "Wav2Vec",
-          "Transformer",
-          "MMS"
+          "MMS",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "语音识别",
@@ -13441,7 +13435,7 @@
         "author": "zai-org",
         "pipeline_tag": "image-to-text",
         "downloads": 2313055,
-        "likes": 2247,
+        "likes": 2248,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -13496,8 +13490,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "BLIP"
+          "BLIP",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "文档理解",
@@ -13575,8 +13569,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "BLIP"
+          "BLIP",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "文档理解",
@@ -13687,7 +13681,7 @@
         "author": "kha-white",
         "pipeline_tag": "image-to-text",
         "downloads": 220893,
-        "likes": 188,
+        "likes": 189,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -14001,10 +13995,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Sentence",
-          "BGE",
           "Embedding",
           "BERT",
+          "BGE",
+          "Sentence",
           "Transformer"
         ],
         "source": "downloads",
@@ -14016,7 +14010,7 @@
         "author": "BAAI",
         "pipeline_tag": "feature-extraction",
         "downloads": 17713129,
-        "likes": 703,
+        "likes": 704,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -14045,10 +14039,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Sentence",
-          "BGE",
           "Embedding",
           "BERT",
+          "BGE",
+          "Sentence",
           "Transformer"
         ],
         "source": "downloads",
@@ -14082,9 +14076,9 @@
           "region:us"
         ],
         "tech_keywords": [
-          "BERT",
-          "Transformer",
           "Sentence",
+          "Transformer",
+          "BERT",
           "Embedding"
         ],
         "source": "downloads",
@@ -14096,7 +14090,7 @@
         "author": "BAAI",
         "pipeline_tag": "feature-extraction",
         "downloads": 8445605,
-        "likes": 469,
+        "likes": 470,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -14124,10 +14118,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Sentence",
-          "BGE",
           "Embedding",
           "BERT",
+          "BGE",
+          "Sentence",
           "Transformer"
         ],
         "source": "downloads",
@@ -14261,13 +14255,13 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Sentence",
           "Embedding",
-          "BERT",
-          "Transformer",
           "E5",
+          "BERT",
           "RoBERTa",
-          "Yi"
+          "Yi",
+          "Sentence",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14292,9 +14286,9 @@
           "region:us"
         ],
         "tech_keywords": [
+          "Sentence",
           "BERT",
-          "Transformer",
-          "Sentence"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14305,7 +14299,7 @@
         "author": "Qwen",
         "pipeline_tag": "feature-extraction",
         "downloads": 4842288,
-        "likes": 1326,
+        "likes": 1327,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -14327,10 +14321,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
           "Sentence",
-          "Embedding",
-          "Qwen"
+          "Transformer",
+          "Qwen",
+          "Embedding"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14385,8 +14379,8 @@
         ],
         "tech_keywords": [
           "BERT",
-          "Transformer",
-          "BGE"
+          "BGE",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14397,7 +14391,7 @@
         "author": "intfloat",
         "pipeline_tag": "feature-extraction",
         "downloads": 1888138,
-        "likes": 649,
+        "likes": 650,
         "num_parameters": null,
         "last_modified": null,
         "tags": [
@@ -14513,13 +14507,13 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Sentence",
           "Embedding",
-          "BERT",
-          "Transformer",
           "E5",
+          "BERT",
           "RoBERTa",
-          "Yi"
+          "Yi",
+          "Sentence",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14553,10 +14547,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "BERT",
           "Transformer",
-          "Sentence",
-          "Embedding"
+          "BERT",
+          "Embedding",
+          "Sentence"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14594,12 +14588,12 @@
           "region:us"
         ],
         "tech_keywords": [
-          "BGE",
           "Embedding",
-          "Reranker",
           "BERT",
-          "Transformer",
-          "RoBERTa"
+          "RoBERTa",
+          "BGE",
+          "Reranker",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14631,10 +14625,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
           "Sentence",
-          "Embedding",
-          "Qwen"
+          "Transformer",
+          "Qwen",
+          "Embedding"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14665,10 +14659,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
           "Sentence",
-          "Embedding",
-          "Qwen"
+          "Transformer",
+          "Qwen",
+          "Embedding"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14699,9 +14693,9 @@
         ],
         "tech_keywords": [
           "BERT",
-          "Transformer",
+          "Embedding",
           "BGE",
-          "Embedding"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14738,8 +14732,8 @@
         ],
         "tech_keywords": [
           "BERT",
-          "Transformer",
-          "Embedding"
+          "Embedding",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14764,8 +14758,8 @@
         ],
         "tech_keywords": [
           "BERT",
-          "Transformer",
-          "BGE"
+          "BGE",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14849,10 +14843,10 @@
           "region:us"
         ],
         "tech_keywords": [
-          "BERT",
           "Transformer",
-          "Sentence",
-          "Embedding"
+          "BERT",
+          "Embedding",
+          "Sentence"
         ],
         "source": "downloads",
         "tech_category": "嵌入模型",
@@ -14887,8 +14881,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "ViT"
+          "ViT",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "图像理解",
@@ -14970,8 +14964,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "ResNet"
+          "ResNet",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "图像理解",
@@ -14997,9 +14991,9 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
           "T5",
-          "ResNet"
+          "ResNet",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "图像理解",
@@ -15077,8 +15071,8 @@
           "not-for-all-audiences"
         ],
         "tech_keywords": [
-          "Transformer",
-          "ViT"
+          "ViT",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "图像理解",
@@ -15183,9 +15177,9 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
+          "Google",
           "ViT",
-          "Google"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "图像理解",
@@ -15243,9 +15237,9 @@
           "not-for-all-audiences"
         ],
         "tech_keywords": [
-          "Transformer",
+          "Google",
           "ViT",
-          "Google"
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "图像理解",
@@ -15379,9 +15373,9 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
           "T5",
-          "ResNet"
+          "ResNet",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "图像理解",
@@ -15407,8 +15401,8 @@
           "region:us"
         ],
         "tech_keywords": [
-          "Transformer",
-          "ResNet"
+          "ResNet",
+          "Transformer"
         ],
         "source": "downloads",
         "tech_category": "图像理解",
@@ -15419,12 +15413,12 @@
   "statistics": {
     "tech_distribution": {
       "多模态模型": 46,
-      "图像生成": 24,
       "语音合成": 8,
-      "语言模型": 44,
+      "图像生成": 24,
+      "其他": 47,
       "嵌入模型": 21,
-      "其他": 46,
       "语音识别": 16,
+      "语言模型": 43,
       "视频生成": 3,
       "图像理解": 2
     },
@@ -15453,10 +15447,9 @@
     "size_distribution": {
       "超大型 (>128B)": 1,
       "大型 (32B-128B)": 3,
-      "中型 (7B-32B)": 2,
       "微型 (<1B)": 1,
-      "未知": 202,
-      "小型 (1B-7B)": 1
+      "未知": 203,
+      "中型 (7B-32B)": 2
     },
     "tech_keywords": {
       "Transformer": 110,
@@ -15465,8 +15458,8 @@
       "Diffusion": 25,
       "Sentence": 22,
       "Embedding": 22,
-      "LLaMA": 20,
       "Llama": 20,
+      "LLaMA": 20,
       "Yi": 13,
       "Meta": 13,
       "DeepSeek": 12,
@@ -15491,8 +15484,8 @@
       "OPT": 2,
       "Phi": 2,
       "OpenAI": 2,
-      "Coqui": 2,
       "XTTS": 2,
+      "Coqui": 2,
       "Baidu": 2,
       "ControlNet": 2,
       "NVIDIA": 2
